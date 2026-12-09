@@ -1,0 +1,90 @@
+{
+  "url": "https://huggingface.co/datasets/PrimeQA/TechQA/resolve/60437bc79ab217679682217598a3693cab78365b/TechQA.tar.gz",
+  "revision": "60437bc79ab217679682217598a3693cab78365b",
+  "files": [
+    {
+      "name": "TechQA",
+      "bytes": 0
+    },
+    {
+      "name": "TechQA/README.txt",
+      "bytes": 5997
+    },
+    {
+      "name": "TechQA/CDLA-Permissive-v1.0.pdf",
+      "bytes": 92209
+    },
+    {
+      "name": "TechQA/technote_corpus",
+      "bytes": 0
+    },
+    {
+      "name": "TechQA/technote_corpus/technotes.id_title_text",
+      "bytes": 2722434043
+    },
+    {
+      "name": "TechQA/technote_corpus/technotes.text",
+      "bytes": 2349812432
+    },
+    {
+      "name": "TechQA/technote_corpus/CDLA-Permissive-v1.0.pdf",
+      "bytes": 92209
+    },
+    {
+      "name": "TechQA/technote_corpus/full_technote_collection.sections.json",
+      "bytes": 6422031925
+    },
+    {
+      "name": "TechQA/technote_corpus/full_technote_collection.txt.bz2",
+      "bytes": 833121612
+    },
+    {
+      "name": "TechQA/validation",
+      "bytes": 0
+    },
+    {
+      "name": "TechQA/validation/validation_questions.json",
+      "bytes": 34987
+    },
+    {
+      "name": "TechQA/validation/validation_reference.json",
+      "bytes": 40697
+    },
+    {
+      "name": "TechQA/validation/validation_example_output.json",
+      "bytes": 14617
+    },
+    {
+      "name": "TechQA/validation/validation_technotes.json",
+      "bytes": 10448626
+    },
+    {
+      "name": "TechQA/training_and_dev",
+      "bytes": 0
+    },
+    {
+      "name": "TechQA/training_and_dev/training_dev_technotes.json",
+      "bytes": 291957707
+    },
+    {
+      "name": "TechQA/training_and_dev/training_dev_technotes.sections.json",
+      "bytes": 239015621
+    },
+    {
+      "name": "TechQA/training_and_dev/training_Q_A.json",
+      "bytes": 1149612
+    },
+    {
+      "name": "TechQA/training_and_dev/dev_Q_A.json",
+      "bytes": 560864
+    },
+    {
+      "name": "TechQA/training_and_dev/training_Q_A.txt",
+      "bytes": 314092
+    },
+    {
+      "name": "TechQA/evaluation.py",
+      "bytes": 12914
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "systems": {
+    "unfiltered_extract": {
+      "tickets": 27,
+      "delivered": 27,
+      "coverage": 1.0,
+      "relevant_citation_per_ticket": 0.4444444444444444,
+      "relevant_citation_among_delivered": 0.4444444444444444
+    },
+    "no_correction": {
+      "tickets": 27,
+      "delivered": 5,
+      "coverage": 0.18518518518518517,
+      "relevant_citation_per_ticket": 0.07407407407407407,
+      "relevant_citation_among_delivered": 0.4
+    },
+    "no_verification": {
+      "tickets": 27,
+      "delivered": 20,
+      "coverage": 0.7407407407407407,
+      "relevant_citation_per_ticket": 0.2962962962962963,
+      "relevant_citation_among_delivered": 0.4
+    },
+    "full": {
+      "tickets": 27,
+      "delivered": 5,
+      "coverage": 0.18518518518518517,
+      "relevant_citation_per_ticket": 0.07407407407407407,
+      "relevant_citation_among_delivered": 0.4
+    }
+  },
+  "corrected": 11,
+  "recovered": 3,
+  "lost": 1,
+  "p95_ms": 3080.9999999999995,
+  "threshold": 0.5,
+  "traces": [
+    {
+      "qid": "504131f4b3e963972857a00ce6f1b0195e1b77472b376f4335394dfefb0e887b",
+      "attempts": 1,
+      "latency_ms": 5904,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "06c8a38eb2f2ade3d248ca302240eb63b2d028f9093208f67a72421741391857",
+      "attempts": 2,
+      "latency_ms": 2598,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "5b5b8e55f912bcace3495a736f6fbea89a7c83aac78c2284e8747e0ae2f21dd5",
+      "attempts": 2,
+      "latency_ms": 2808,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "bce69b5213d0ab97e030a262129bd334be8a7cd16d64e1c09963d6f41f31b361",
+      "attempts": 2,
+      "latency_ms": 3198,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "7c1c8fb2a4f3957acb8370ae70c1eda84ba4cade34131d5bcd9c1097904b0662",
+      "attempts": 1,
+      "latency_ms": 1377,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "e005a73b87bc7ebc1ec4fb7fec9678a3a49fadcacbd286ccf2df6d2f00fdc384",
+      "attempts": 1,
+      "latency_ms": 1399,
+      "status": "abstained",
+      "initial_relevant": false,
+      "final_relevant": false
+    },
+    {
+      "qid": "d60cb2ab4cc4a73fcf2902d16dd527aa34ac72d0ba84b10caa1dd7edc8cc8213",
+      "attempts": 1,
+      "latency_ms": 1322,
+      "status": "answered",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "8e75dbb729b85f2a0775353cab99cdfd660f13a0ab758d2889bf19cb40aa5cf4",
+      "attempts": 2,
+      "latency_ms": 2053,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "97654abb95db335004d5a4b8abcabe3bba9096359f5941b66c9ee79f9e83cdce",
+      "attempts": 2,
+      "latency_ms": 2063,
+      "status": "abstained",
+      "initial_relevant": false,
+      "final_relevant": false
+    },
+    {
+      "qid": "63cf838f72d74ee6a3ac100f1612b88714c5e295a45861a89db64a2ae043ad73",
+      "attempts": 1,
+      "latency_ms": 1248,
+      "status": "answered",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "7b49ca1875673e2cc7d927c982436032bc385542d1e4528868a72b4c9696da17",
+      "attempts": 2,
+      "latency_ms": 2046,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "1b4d84cea050433478089760fe7f4c678a5966e8fe60b1f34d987f3732d6aaf7",
+      "attempts": 2,
+      "latency_ms": 2323,
+      "status": "abstained",
+      "initial_relevant": false,
+      "final_relevant": true
+    },
+    {
+      "qid": "5791aacfdf851fd3faa351c541fd7e5ad1aded2c6f6a0404a811542e536a347d",
+      "attempts": 1,
+      "latency_ms": 1404,
+      "status": "answered",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "f057b8b3486cb905ef60bc640d445173cc432f2ba14e2f0a1436022331bb0676",
+      "attempts": 1,
+      "latency_ms": 1377,
+      "status": "answered",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "c2a439fb70182a6aae837617ed9c7070f41fb1b27d7b781de5981eccd7eae0a9",
+      "attempts": 1,
+      "latency_ms": 1404,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "cdc178348186fdf4cb22b2d1d6f7534686eacb39651d0f56ef296fd3e0ffa45d",
+      "attempts": 1,
+      "latency_ms": 1561,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "47bb64644fde4c07b60a63264775d8eb1ded54b44b522e5082bae5c50422eb13",
+      "attempts": 2,
+      "latency_ms": 2629,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": false
+    },
+    {
+      "qid": "3cf6408f28490c276a934ab4f3ea536c6e843d5c323c31b612db88c090523411",
+      "attempts": 1,
+      "latency_ms": 1531,
+      "status": "abstained",
+      "initial_relevant": false,
+      "final_relevant": false
+    },
+    {
+      "qid": "2a5aceb0f0ea07570a476ed71d1b37e3e80a6aaa348f00ad1ebe972cfac26387",
+      "attempts": 2,
+      "latency_ms": 2805,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "aae4edbd27d89d21df1287ca7d6d8ade6959933b9685e7d6f6f5e8c87e3b9599",
+      "attempts": 1,
+      "latency_ms": 1335,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "355606a949e2b79257638c71de83beb60317020812319b75a7405d55738d3d32",
+      "attempts": 1,
+      "latency_ms": 1467,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "6dcd27ac206c0a432cdb0dc1287dae2e4eb8baada0d9c281f702a0074e2061bd",
+      "attempts": 1,
+      "latency_ms": 1533,
+      "status": "abstained",
+      "initial_relevant": false,
+      "final_relevant": false
+    },
+    {
+      "qid": "59823bdf6c6139724842552d93f07d3e7ea901fd27fd010d38da1bb1b50852cf",
+      "attempts": 1,
+      "latency_ms": 1280,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "7295458b5a9585d736a6ef452d3d0743b25443a9f5891f0c72d9ff838a9ed5dd",
+      "attempts": 2,
+      "latency_ms": 1780,
+      "status": "abstained",
+      "initial_relevant": false,
+      "final_relevant": true
+    },
+    {
+      "qid": "388ef0629832449fab524cc877268fd11f9a5008e8c2490b4be6ac2c2574be67",
+      "attempts": 1,
+      "latency_ms": 1240,
+      "status": "answered",
+      "initial_relevant": true,
+      "final_relevant": true
+    },
+    {
+      "qid": "0f13d240215a4ee0df81262098b0ca9996fb4aa0ceeb369a3c299d4adadddb84",
+      "attempts": 2,
+      "latency_ms": 1968,
+      "status": "abstained",
+      "initial_relevant": false,
+      "final_relevant": true
+    },
+    {
+      "qid": "fb5e6b4622fc817d6a3cfb1ae59bfe6638ed7fc6da17f3d28004be4774b3be6e",
+      "attempts": 1,
+      "latency_ms": 1210,
+      "status": "abstained",
+      "initial_relevant": true,
+      "final_relevant": true
+    }
+  ]
+}

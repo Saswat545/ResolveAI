@@ -1,0 +1,43 @@
+{
+  "source_revision": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+  "source_questions": 50,
+  "sentences": 364,
+  "protocol": "One response per source, seed 42, 25 labeled and 25 unlabeled responses from distinct good QA test sources. Highest lexical-overlap passage per sentence.",
+  "confusion": [
+    [
+      112,
+      203
+    ],
+    [
+      4,
+      45
+    ]
+  ],
+  "classification": {
+    "False": {
+      "precision": 0.9655172413793104,
+      "recall": 0.35555555555555557,
+      "f1-score": 0.5197215777262181,
+      "support": 315.0
+    },
+    "True": {
+      "precision": 0.1814516129032258,
+      "recall": 0.9183673469387755,
+      "f1-score": 0.30303030303030304,
+      "support": 49.0
+    },
+    "accuracy": 0.43131868131868134,
+    "macro avg": {
+      "precision": 0.5734844271412681,
+      "recall": 0.6369614512471655,
+      "f1-score": 0.41137594037826053,
+      "support": 364.0
+    },
+    "weighted avg": {
+      "precision": 0.8599699452382991,
+      "recall": 0.43131868131868134,
+      "f1-score": 0.49055159844022955,
+      "support": 364.0
+    }
+  }
+}

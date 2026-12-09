@@ -1,0 +1,185 @@
+{
+  "pairs": 27,
+  "strategies": {
+    "economical": {
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 1.0
+    },
+    "advanced": {
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 10.0
+    },
+    "archive_router": {
+      "coverage": 0.5555555555555556,
+      "adherent_per_ticket": 0.37037037037037035,
+      "adherent_among_delivered": 0.6666666666666666,
+      "illustrative_units_per_ticket": 3.888888888888889
+    },
+    "question_router": {
+      "coverage": 0.7037037037037037,
+      "adherent_per_ticket": 0.3333333333333333,
+      "adherent_among_delivered": 0.47368421052631576,
+      "illustrative_units_per_ticket": 5.37037037037037
+    },
+    "oracle": {
+      "coverage": 0.8148148148148148,
+      "adherent_per_ticket": 0.8148148148148148,
+      "adherent_among_delivered": 1.0,
+      "illustrative_units_per_ticket": 2.814814814814815
+    }
+  },
+  "curve": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 1.0
+    },
+    {
+      "threshold": 0.05,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 1.0
+    },
+    {
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 2.0
+    },
+    {
+      "threshold": 0.15000000000000002,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5555555555555556,
+      "adherent_among_delivered": 0.5555555555555556,
+      "illustrative_units_per_ticket": 3.0
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 4.333333333333333
+    },
+    {
+      "threshold": 0.25,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5555555555555556,
+      "adherent_among_delivered": 0.5555555555555556,
+      "illustrative_units_per_ticket": 5.333333333333333
+    },
+    {
+      "threshold": 0.30000000000000004,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5555555555555556,
+      "adherent_among_delivered": 0.5555555555555556,
+      "illustrative_units_per_ticket": 6.333333333333333
+    },
+    {
+      "threshold": 0.35000000000000003,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5555555555555556,
+      "adherent_among_delivered": 0.5555555555555556,
+      "illustrative_units_per_ticket": 7.333333333333333
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 7.666666666666667
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.6296296296296297,
+      "adherent_among_delivered": 0.6296296296296297,
+      "illustrative_units_per_ticket": 8.333333333333334
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.6296296296296297,
+      "adherent_among_delivered": 0.6296296296296297,
+      "illustrative_units_per_ticket": 9.0
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.6296296296296297,
+      "adherent_among_delivered": 0.6296296296296297,
+      "illustrative_units_per_ticket": 9.0
+    },
+    {
+      "threshold": 0.6000000000000001,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 9.666666666666666
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 10.0
+    },
+    {
+      "threshold": 0.7000000000000001,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 10.0
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 10.0
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 10.0
+    },
+    {
+      "threshold": 0.8500000000000001,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 10.0
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 10.0
+    },
+    {
+      "threshold": 0.9500000000000001,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 10.0
+    },
+    {
+      "threshold": 1.0,
+      "coverage": 1.0,
+      "adherent_per_ticket": 0.5925925925925926,
+      "adherent_among_delivered": 0.5925925925925926,
+      "illustrative_units_per_ticket": 10.0
+    }
+  ],
+  "cost_assumption": "One illustrative unit per economical response and ten per advanced response. No billing data."
+}

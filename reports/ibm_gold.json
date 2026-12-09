@@ -1,0 +1,263 @@
+{
+  "ibm_splits": {
+    "training": {
+      "rows": 600,
+      "answerable": 450
+    },
+    "dev": {
+      "rows": 310,
+      "answerable": 160
+    }
+  },
+  "profile_questions_linked": 180,
+  "internal_test": 27,
+  "answerable": 18,
+  "delivered": 5,
+  "answerable_mean_token_f1": 0.05739857199367557,
+  "unanswerable_correct_abstentions": 8,
+  "rows": [
+    {
+      "qid": "504131f4b3e963972857a00ce6f1b0195e1b77472b376f4335394dfefb0e887b",
+      "original_ids": [
+        "TRAIN_Q176"
+      ],
+      "answerable": false,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "06c8a38eb2f2ade3d248ca302240eb63b2d028f9093208f67a72421741391857",
+      "original_ids": [
+        "TRAIN_Q334"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "5b5b8e55f912bcace3495a736f6fbea89a7c83aac78c2284e8747e0ae2f21dd5",
+      "original_ids": [
+        "TRAIN_Q383"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "bce69b5213d0ab97e030a262129bd334be8a7cd16d64e1c09963d6f41f31b361",
+      "original_ids": [
+        "TRAIN_Q318"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "7c1c8fb2a4f3957acb8370ae70c1eda84ba4cade34131d5bcd9c1097904b0662",
+      "original_ids": [
+        "TRAIN_Q380"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "e005a73b87bc7ebc1ec4fb7fec9678a3a49fadcacbd286ccf2df6d2f00fdc384",
+      "original_ids": [
+        "TRAIN_Q571"
+      ],
+      "answerable": false,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "d60cb2ab4cc4a73fcf2902d16dd527aa34ac72d0ba84b10caa1dd7edc8cc8213",
+      "original_ids": [
+        "TRAIN_Q130"
+      ],
+      "answerable": true,
+      "delivered": true,
+      "token_f1": 0.07407407407407407
+    },
+    {
+      "qid": "8e75dbb729b85f2a0775353cab99cdfd660f13a0ab758d2889bf19cb40aa5cf4",
+      "original_ids": [
+        "TRAIN_Q332"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "97654abb95db335004d5a4b8abcabe3bba9096359f5941b66c9ee79f9e83cdce",
+      "original_ids": [
+        "TRAIN_Q119"
+      ],
+      "answerable": false,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "63cf838f72d74ee6a3ac100f1612b88714c5e295a45861a89db64a2ae043ad73",
+      "original_ids": [
+        "TRAIN_Q449"
+      ],
+      "answerable": true,
+      "delivered": true,
+      "token_f1": 0.4090909090909091
+    },
+    {
+      "qid": "7b49ca1875673e2cc7d927c982436032bc385542d1e4528868a72b4c9696da17",
+      "original_ids": [
+        "TRAIN_Q228"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "1b4d84cea050433478089760fe7f4c678a5966e8fe60b1f34d987f3732d6aaf7",
+      "original_ids": [
+        "TRAIN_Q484"
+      ],
+      "answerable": false,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "5791aacfdf851fd3faa351c541fd7e5ad1aded2c6f6a0404a811542e536a347d",
+      "original_ids": [
+        "TRAIN_Q310"
+      ],
+      "answerable": true,
+      "delivered": true,
+      "token_f1": 0.32967032967032966
+    },
+    {
+      "qid": "f057b8b3486cb905ef60bc640d445173cc432f2ba14e2f0a1436022331bb0676",
+      "original_ids": [
+        "TRAIN_Q052"
+      ],
+      "answerable": true,
+      "delivered": true,
+      "token_f1": 0.22033898305084745
+    },
+    {
+      "qid": "c2a439fb70182a6aae837617ed9c7070f41fb1b27d7b781de5981eccd7eae0a9",
+      "original_ids": [
+        "TRAIN_Q504"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "cdc178348186fdf4cb22b2d1d6f7534686eacb39651d0f56ef296fd3e0ffa45d",
+      "original_ids": [
+        "TRAIN_Q423"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "47bb64644fde4c07b60a63264775d8eb1ded54b44b522e5082bae5c50422eb13",
+      "original_ids": [
+        "TRAIN_Q567"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "3cf6408f28490c276a934ab4f3ea536c6e843d5c323c31b612db88c090523411",
+      "original_ids": [
+        "TRAIN_Q141"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "2a5aceb0f0ea07570a476ed71d1b37e3e80a6aaa348f00ad1ebe972cfac26387",
+      "original_ids": [
+        "TRAIN_Q552"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "aae4edbd27d89d21df1287ca7d6d8ade6959933b9685e7d6f6f5e8c87e3b9599",
+      "original_ids": [
+        "TRAIN_Q391"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "355606a949e2b79257638c71de83beb60317020812319b75a7405d55738d3d32",
+      "original_ids": [
+        "TRAIN_Q317"
+      ],
+      "answerable": false,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "6dcd27ac206c0a432cdb0dc1287dae2e4eb8baada0d9c281f702a0074e2061bd",
+      "original_ids": [
+        "TRAIN_Q075"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "59823bdf6c6139724842552d93f07d3e7ea901fd27fd010d38da1bb1b50852cf",
+      "original_ids": [
+        "TRAIN_Q250"
+      ],
+      "answerable": true,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "7295458b5a9585d736a6ef452d3d0743b25443a9f5891f0c72d9ff838a9ed5dd",
+      "original_ids": [
+        "TRAIN_Q142"
+      ],
+      "answerable": false,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "388ef0629832449fab524cc877268fd11f9a5008e8c2490b4be6ac2c2574be67",
+      "original_ids": [
+        "TRAIN_Q153"
+      ],
+      "answerable": false,
+      "delivered": true,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "0f13d240215a4ee0df81262098b0ca9996fb4aa0ceeb369a3c299d4adadddb84",
+      "original_ids": [
+        "TRAIN_Q558"
+      ],
+      "answerable": false,
+      "delivered": false,
+      "token_f1": 0.0
+    },
+    {
+      "qid": "fb5e6b4622fc817d6a3cfb1ae59bfe6638ed7fc6da17f3d28004be4774b3be6e",
+      "original_ids": [
+        "TRAIN_Q542"
+      ],
+      "answerable": false,
+      "delivered": false,
+      "token_f1": 0.0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+-r requirements.txt
+mlflow-skinny==3.18.0
+matplotlib
+nbformat
+playwright==1.65.3
+imageio-ffmpeg==0.8.2
+pillow

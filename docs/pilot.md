@@ -1,0 +1,11 @@
+# Hosted pilot and annotation
+
+Local inference is the default. To collect paired Gemini responses for research, configure GEMINI_API_KEY and the exact GEMINI_ECONOMICAL_MODEL and GEMINI_ADVANCED_MODEL identifiers in the process environment. Set GEMINI_ECONOMICAL_INPUT_INR_PER_MILLION, GEMINI_ECONOMICAL_OUTPUT_INR_PER_MILLION, GEMINI_ADVANCED_INPUT_INR_PER_MILLION and GEMINI_ADVANCED_OUTPUT_INR_PER_MILLION to verified rates for the configured models. Set GEMINI_BUDGET_INR to the desired experiment allocation within the project ceiling. Reserve funds separately for hosting. No credentials belong in Git.
+
+1. Run `python -m scripts.pilot collect train --limit 5`. Both models receive identical questions and passage bundles. Cached responses include model identity, usage and estimated charges. A local SQLite ledger tracks spend reservations across restarts.
+2. Give an independent reviewer the shuffled review-train.jsonl in data/pilot. Hide generation identities. Score each response on correctness, completeness for the stated product and version, actionable relevance and support for every troubleshooting claim. Mark 1 only when all four pass. Empty answers receive 0. Retain a short reason, adjudicate disagreements, and produce a CSV with columns id and acceptable.
+3. Expand training collection and repeat for validation tickets. Combine adjudicated training and validation labels in one CSV. All routing classes must have representative examples. Run `python -m scripts.pilot train PATH_TO_LABELS.csv`. Only complete, context-matched pairs enter training.
+4. Set RESOLVEAI_PROVIDER=gemini only for a live pilot. The application checks the exact paired model identifiers before applying the learned router. When a matching model is unavailable it starts with the economical tier. A failed verification permits one advanced generation.
+5. Collect test labels separately after freezing the configuration. Report human acceptability, coverage, actual billed tokens, total cost including retries and p95 latency. Archive replay uses different models and an adherence-only rubric.
+
+The budget ledger reserves an estimate before each provider call and retains that reservation on ambiguous failures. Price changes, provider billing rules and other account activity can change final charges. Run a single pilot writer for a given cache and retain its ledger.

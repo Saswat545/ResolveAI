@@ -1,0 +1,9 @@
+{
+  "chunk_words": 300,
+  "stride_words": 240,
+  "cpu_question_limit": 180,
+  "fusion_candidates": 20,
+  "rrf_constant": 60,
+  "final_evidence_count": 3,
+  "generation_max_tokens": 700
+}

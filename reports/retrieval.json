@@ -1,0 +1,611 @@
+{
+  "questions": 26,
+  "scores": {
+    "bm25": {
+      "recall_at_5": 0.6682692307692306,
+      "mrr_at_5": 0.7224358974358973,
+      "recall_change_vs_bm25_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "dense": {
+      "recall_at_5": 0.6823717948717949,
+      "mrr_at_5": 0.7435897435897437,
+      "recall_change_vs_bm25_ci95": [
+        -0.17541736343366776,
+        0.1923816287878788
+      ]
+    },
+    "hybrid": {
+      "recall_at_5": 0.6586538461538461,
+      "mrr_at_5": 0.7384615384615384,
+      "recall_change_vs_bm25_ci95": [
+        -0.1277898550724638,
+        0.08206206896551717
+      ]
+    },
+    "rerank": {
+      "recall_at_5": 0.7169871794871795,
+      "mrr_at_5": 0.7032051282051281,
+      "recall_change_vs_bm25_ci95": [
+        -0.09553879310344829,
+        0.21252840909090906
+      ]
+    }
+  },
+  "records": [
+    {
+      "qid": "504131f4b3e963972857a00ce6f1b0195e1b77472b376f4335394dfefb0e887b",
+      "group": "504131f4b3e963972857a00ce6f1b0195e1b77472b376f4335394dfefb0e887b",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "06c8a38eb2f2ade3d248ca302240eb63b2d028f9093208f67a72421741391857",
+      "group": "06c8a38eb2f2ade3d248ca302240eb63b2d028f9093208f67a72421741391857",
+      "systems": {
+        "bm25": [
+          0.5,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          0.5,
+          1.0
+        ],
+        "rerank": [
+          0.5,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "5b5b8e55f912bcace3495a736f6fbea89a7c83aac78c2284e8747e0ae2f21dd5",
+      "group": "5b5b8e55f912bcace3495a736f6fbea89a7c83aac78c2284e8747e0ae2f21dd5",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "bce69b5213d0ab97e030a262129bd334be8a7cd16d64e1c09963d6f41f31b361",
+      "group": "bce69b5213d0ab97e030a262129bd334be8a7cd16d64e1c09963d6f41f31b361",
+      "systems": {
+        "bm25": [
+          0.8,
+          0.5
+        ],
+        "dense": [
+          0.2,
+          1.0
+        ],
+        "hybrid": [
+          0.6,
+          1.0
+        ],
+        "rerank": [
+          0.4,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "7c1c8fb2a4f3957acb8370ae70c1eda84ba4cade34131d5bcd9c1097904b0662",
+      "group": "59823bdf6c6139724842552d93f07d3e7ea901fd27fd010d38da1bb1b50852cf",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "d60cb2ab4cc4a73fcf2902d16dd527aa34ac72d0ba84b10caa1dd7edc8cc8213",
+      "group": "d60cb2ab4cc4a73fcf2902d16dd527aa34ac72d0ba84b10caa1dd7edc8cc8213",
+      "systems": {
+        "bm25": [
+          0.5,
+          1.0
+        ],
+        "dense": [
+          0.5,
+          1.0
+        ],
+        "hybrid": [
+          0.75,
+          1.0
+        ],
+        "rerank": [
+          0.75,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "8e75dbb729b85f2a0775353cab99cdfd660f13a0ab758d2889bf19cb40aa5cf4",
+      "group": "8e75dbb729b85f2a0775353cab99cdfd660f13a0ab758d2889bf19cb40aa5cf4",
+      "systems": {
+        "bm25": [
+          1.0,
+          0.5
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    {
+      "qid": "97654abb95db335004d5a4b8abcabe3bba9096359f5941b66c9ee79f9e83cdce",
+      "group": "97654abb95db335004d5a4b8abcabe3bba9096359f5941b66c9ee79f9e83cdce",
+      "systems": {
+        "bm25": [
+          0.3333333333333333,
+          0.2
+        ],
+        "dense": [
+          0.0,
+          0
+        ],
+        "hybrid": [
+          0.3333333333333333,
+          0.2
+        ],
+        "rerank": [
+          0.0,
+          0
+        ]
+      }
+    },
+    {
+      "qid": "63cf838f72d74ee6a3ac100f1612b88714c5e295a45861a89db64a2ae043ad73",
+      "group": "63cf838f72d74ee6a3ac100f1612b88714c5e295a45861a89db64a2ae043ad73",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "7b49ca1875673e2cc7d927c982436032bc385542d1e4528868a72b4c9696da17",
+      "group": "7b49ca1875673e2cc7d927c982436032bc385542d1e4528868a72b4c9696da17",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "1b4d84cea050433478089760fe7f4c678a5966e8fe60b1f34d987f3732d6aaf7",
+      "group": "1b4d84cea050433478089760fe7f4c678a5966e8fe60b1f34d987f3732d6aaf7",
+      "systems": {
+        "bm25": [
+          1.0,
+          0.3333333333333333
+        ],
+        "dense": [
+          0.0,
+          0
+        ],
+        "hybrid": [
+          0.0,
+          0
+        ],
+        "rerank": [
+          1.0,
+          0.2
+        ]
+      }
+    },
+    {
+      "qid": "5791aacfdf851fd3faa351c541fd7e5ad1aded2c6f6a0404a811542e536a347d",
+      "group": "355606a949e2b79257638c71de83beb60317020812319b75a7405d55738d3d32",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "f057b8b3486cb905ef60bc640d445173cc432f2ba14e2f0a1436022331bb0676",
+      "group": "f057b8b3486cb905ef60bc640d445173cc432f2ba14e2f0a1436022331bb0676",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          0.5
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          0.3333333333333333
+        ]
+      }
+    },
+    {
+      "qid": "c2a439fb70182a6aae837617ed9c7070f41fb1b27d7b781de5981eccd7eae0a9",
+      "group": "c2a439fb70182a6aae837617ed9c7070f41fb1b27d7b781de5981eccd7eae0a9",
+      "systems": {
+        "bm25": [
+          0.5,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "cdc178348186fdf4cb22b2d1d6f7534686eacb39651d0f56ef296fd3e0ffa45d",
+      "group": "cdc178348186fdf4cb22b2d1d6f7534686eacb39651d0f56ef296fd3e0ffa45d",
+      "systems": {
+        "bm25": [
+          0.0,
+          0
+        ],
+        "dense": [
+          1.0,
+          0.5
+        ],
+        "hybrid": [
+          0.0,
+          0
+        ],
+        "rerank": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    {
+      "qid": "47bb64644fde4c07b60a63264775d8eb1ded54b44b522e5082bae5c50422eb13",
+      "group": "47bb64644fde4c07b60a63264775d8eb1ded54b44b522e5082bae5c50422eb13",
+      "systems": {
+        "bm25": [
+          0.0,
+          0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          0.0,
+          0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "3cf6408f28490c276a934ab4f3ea536c6e843d5c323c31b612db88c090523411",
+      "group": "355606a949e2b79257638c71de83beb60317020812319b75a7405d55738d3d32",
+      "systems": {
+        "bm25": [
+          0.0,
+          0
+        ],
+        "dense": [
+          0.0,
+          0
+        ],
+        "hybrid": [
+          0.0,
+          0
+        ],
+        "rerank": [
+          0.0,
+          0
+        ]
+      }
+    },
+    {
+      "qid": "2a5aceb0f0ea07570a476ed71d1b37e3e80a6aaa348f00ad1ebe972cfac26387",
+      "group": "2a5aceb0f0ea07570a476ed71d1b37e3e80a6aaa348f00ad1ebe972cfac26387",
+      "systems": {
+        "bm25": [
+          0.5,
+          0.25
+        ],
+        "dense": [
+          0.75,
+          1.0
+        ],
+        "hybrid": [
+          0.75,
+          1.0
+        ],
+        "rerank": [
+          0.75,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "aae4edbd27d89d21df1287ca7d6d8ade6959933b9685e7d6f6f5e8c87e3b9599",
+      "group": "aae4edbd27d89d21df1287ca7d6d8ade6959933b9685e7d6f6f5e8c87e3b9599",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "355606a949e2b79257638c71de83beb60317020812319b75a7405d55738d3d32",
+      "group": "355606a949e2b79257638c71de83beb60317020812319b75a7405d55738d3d32",
+      "systems": {
+        "bm25": [
+          0.6666666666666666,
+          1.0
+        ],
+        "dense": [
+          0.6666666666666666,
+          0.3333333333333333
+        ],
+        "hybrid": [
+          0.6666666666666666,
+          0.5
+        ],
+        "rerank": [
+          0.6666666666666666,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "6dcd27ac206c0a432cdb0dc1287dae2e4eb8baada0d9c281f702a0074e2061bd",
+      "group": "6dcd27ac206c0a432cdb0dc1287dae2e4eb8baada0d9c281f702a0074e2061bd",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          0.0,
+          0
+        ],
+        "hybrid": [
+          0.5,
+          0.5
+        ],
+        "rerank": [
+          0.0,
+          0
+        ]
+      }
+    },
+    {
+      "qid": "59823bdf6c6139724842552d93f07d3e7ea901fd27fd010d38da1bb1b50852cf",
+      "group": "59823bdf6c6139724842552d93f07d3e7ea901fd27fd010d38da1bb1b50852cf",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "7295458b5a9585d736a6ef452d3d0743b25443a9f5891f0c72d9ff838a9ed5dd",
+      "group": "355606a949e2b79257638c71de83beb60317020812319b75a7405d55738d3d32",
+      "systems": {
+        "bm25": [
+          0.25,
+          1.0
+        ],
+        "dense": [
+          0.25,
+          1.0
+        ],
+        "hybrid": [
+          0.25,
+          0.5
+        ],
+        "rerank": [
+          0.0,
+          0
+        ]
+      }
+    },
+    {
+      "qid": "388ef0629832449fab524cc877268fd11f9a5008e8c2490b4be6ac2c2574be67",
+      "group": "388ef0629832449fab524cc877268fd11f9a5008e8c2490b4be6ac2c2574be67",
+      "systems": {
+        "bm25": [
+          1.0,
+          1.0
+        ],
+        "dense": [
+          1.0,
+          1.0
+        ],
+        "hybrid": [
+          1.0,
+          1.0
+        ],
+        "rerank": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "qid": "0f13d240215a4ee0df81262098b0ca9996fb4aa0ceeb369a3c299d4adadddb84",
+      "group": "0f13d240215a4ee0df81262098b0ca9996fb4aa0ceeb369a3c299d4adadddb84",
+      "systems": {
+        "bm25": [
+          0.2,
+          0.5
+        ],
+        "dense": [
+          0.0,
+          0
+        ],
+        "hybrid": [
+          0.4,
+          0.5
+        ],
+        "rerank": [
+          0.2,
+          0.25
+        ]
+      }
+    },
+    {
+      "qid": "fb5e6b4622fc817d6a3cfb1ae59bfe6638ed7fc6da17f3d28004be4774b3be6e",
+      "group": "fb5e6b4622fc817d6a3cfb1ae59bfe6638ed7fc6da17f3d28004be4774b3be6e",
+      "systems": {
+        "bm25": [
+          0.125,
+          0.5
+        ],
+        "dense": [
+          0.375,
+          1.0
+        ],
+        "hybrid": [
+          0.375,
+          1.0
+        ],
+        "rerank": [
+          0.375,
+          0.5
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[project]
+name = "resolveai"
+version = "0.1.0"
+description = "Local research workspace for evidence-guided support routing and claim verification"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["resolveai"]
+packages = ["src", "backend", "scripts"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
