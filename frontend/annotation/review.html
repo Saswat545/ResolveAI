@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ResolveAI evidence review</title>
+<style>
+:root{font:16px "Segoe UI",sans-serif;color:#172b46;background:#edf3f7}
+*{box-sizing:border-box}body{margin:0}header{background:#173855;color:white;padding:24px max(24px,calc((100vw - 1180px)/2))}
+h1{margin:0;font:600 clamp(24px,4vw,38px) Georgia,serif}h2{font-size:22px}p{line-height:1.55}
+main{max-width:1228px;margin:auto;padding:24px}#review{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,370px);gap:24px;align-items:start}
+#review[hidden]{display:none}article,aside,#login{border:1px solid #b8c9d8;background:white;border-radius:12px;padding:20px}
+aside{position:sticky;top:16px}details{border-top:1px solid #b8c9d8;padding:14px 0}summary{cursor:pointer;font-weight:650}
+details p{margin-bottom:0;white-space:pre-wrap;overflow-wrap:anywhere}
+button,input,textarea{font:inherit}textarea{width:100%;min-height:112px}textarea,input[type=text]{padding:10px;border:1px solid #71869b;border-radius:4px}
+button{padding:8px 12px;border:1px solid #71869b;border-radius:5px;background:white;color:inherit;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}.primary{background:#12685f;color:white;border-color:#12685f}
+nav,.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}fieldset{border:none;padding:0;margin:0 0 12px}
+fieldset label{display:block;padding:7px 0}fieldset small{display:block;margin-left:24px}
+:focus-visible{outline:3px solid #137d78;outline-offset:3px}progress{width:100%;accent-color:#12685f}#status{min-height:1.6em}
+@media(max-width:760px){#review{grid-template-columns:1fr}aside{position:static}}
+</style>
+<header><h1>ResolveAI evidence review</h1></header>
+<main>
+<form id="login"><label for="reviewer">Reviewer ID</label><p>Use the same ID and browser to resume your review. Each reviewer should use a distinct ID.</p><input id="reviewer" type="text" required maxlength="40" pattern="[a-zA-Z0-9][a-zA-Z0-9_\-]{0,39}"> <button class="primary">Open review</button><p id="login-error" role="alert"></p></form>
+<section id="review" hidden>
+<article><nav><button id="previous" type="button">Previous</button><span id="position"></span><button id="next" type="button">Next</button></nav>
+<h2 id="question" tabindex="-1"></h2><div id="passages"></div></article>
+<aside><div class="actions"><strong id="reviewer-name"></strong><button id="switch" type="button">Switch reviewer</button></div>
+<label for="progress">Ratings saved <span id="count"></span></label><progress id="progress"></progress>
+<form id="rating"><fieldset><legend>Evidence sufficiency</legend>
+<label><input required type="radio" name="label" value="sufficient"> Sufficient<small>Supports a complete answer for the stated product and version.</small></label>
+<label><input type="radio" name="label" value="incomplete"> Incomplete<small>Relevant evidence is missing a required fact, condition or step.</small></label>
+<label><input type="radio" name="label" value="irrelevant"> Irrelevant<small>The passages do not address the question.</small></label>
+</fieldset><label for="reason">Reason</label><textarea id="reason" required></textarea>
+<div class="actions"><button class="primary">Save rating</button><button type="button" id="export" disabled>Export CSV</button></div></form>
+<p id="status" role="status"></p></aside>
+</section>
+</main>
+<script type="application/json" id="dataset">__BUNDLES__</script>
+<script>
+const {revision,bundles}=JSON.parse(document.querySelector("#dataset").textContent);
+const get=id=>document.getElementById(id);
+let index=0, key, reviewer, ratings, dirty=false;
+const form=get("rating");
+const savedCount=()=>bundles.filter(bundle=>Object.hasOwn(ratings,bundle.id)).length;
+function progress(){
+  get("progress").max=bundles.length;
+  get("progress").value=savedCount();
+  get("count").textContent=savedCount()+" / "+bundles.length;
+  get("export").disabled=dirty||savedCount()!==bundles.length;
+}
+function show(focus=false){
+  const bundle=bundles[index], saved=ratings[bundle.id];
+  get("position").textContent=`Bundle ${index+1} of ${bundles.length}`;
+  get("question").textContent=bundle.question;
+  get("passages").replaceChildren(...bundle.passages.map((text,i)=>{
+    const panel=document.createElement("details"), summary=document.createElement("summary"), passage=document.createElement("p");
+    summary.textContent=`Passage ${i+1}`; passage.textContent=text;
+    panel.open=true; panel.append(summary,passage); return panel;
+  }));
+  form.reset();
+  if(saved){form.elements.label.value=saved.label;get("reason").value=saved.reason;}
+  get("previous").disabled=index===0;
+  get("next").disabled=index===bundles.length-1;
+  get("status").textContent=saved?"Rating saved.":"";
+  dirty=false; progress();
+  if(focus)get("question").focus();
+}
+get("login").addEventListener("submit",event=>{
+  event.preventDefault();
+  reviewer=get("reviewer").value.toLowerCase();
+  key=`resolveai-review:${revision}:${reviewer}`;
+  try {
+    ratings=JSON.parse(localStorage.getItem(key)||"{}");
+    localStorage.setItem(key,JSON.stringify(ratings));
+  } catch {
+    get("login-error").textContent="Allow local browser storage or open the page through the local review server.";
+    return;
+  }
+  const pending=bundles.findIndex(bundle=>!Object.hasOwn(ratings,bundle.id));
+  index=pending<0?0:pending;
+  get("reviewer-name").textContent=reviewer;
+  get("login").hidden=true; get("review").hidden=false; show(true);
+});
+function canLeave(){
+  if(!dirty)return true;
+  get("status").textContent="Save your current edits before leaving this bundle.";
+  return false;
+}
+get("previous").onclick=()=>{if(canLeave()){index--;show(true);}};
+get("next").onclick=()=>{if(canLeave()){index++;show(true);}};
+get("switch").onclick=()=>{if(canLeave()){get("review").hidden=true;get("login").hidden=false;get("reviewer").value="";get("reviewer").focus();}};
+form.oninput=()=>{dirty=true;get("status").textContent="Unsaved edits.";progress();};
+form.onsubmit=event=>{
+  event.preventDefault();
+  const reason=get("reason").value.trim();
+  if(!reason){get("status").textContent="Enter a reason before saving.";get("reason").focus();return;}
+  try {
+    const latest=JSON.parse(localStorage.getItem(key)||"{}");
+    latest[bundles[index].id]={label:form.elements.label.value,reason};
+    localStorage.setItem(key,JSON.stringify(latest)); ratings=latest;
+    dirty=false;get("status").textContent="Rating saved.";progress();
+  } catch {get("status").textContent="Browser storage failed. Keep this page open and retry.";}
+};
+get("export").onclick=()=>{
+  const quote=text=>'"'+text.replaceAll('"','""')+'"';
+  const rows=bundles.map(({id})=>[id,ratings[id].label,ratings[id].reason].map(quote).join(","));
+  const url=URL.createObjectURL(new Blob([["id,label,reason",...rows].join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}));
+  const link=document.createElement("a");link.href=url;link.download=`resolveai-ratings-${reviewer}.csv`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+window.addEventListener("beforeunload",event=>{if(dirty){event.preventDefault();event.returnValue="";}});
+</script>
+</html>

@@ -1,0 +1,85 @@
+{
+  "algorithmic_screen": "semantic-leakage-screen.json",
+  "reviewer": "agent review of questions only",
+  "scored_answers": 0,
+  "quarantined": 6,
+  "reviews": [
+    {
+      "id": "561228318747bcf88ea415196046037e231e7697f76e4e0e27f57f3b43b9fe6f",
+      "neighbor": "2319a10f344eac99f25b66e27c4946581f2a41d0b060d641b454b4178904a4b1",
+      "cosine": 0.829462468624115,
+      "decision": "retain",
+      "reason": "Java compatibility and product support dates are distinct questions."
+    },
+    {
+      "id": "70099dd67c19d6c07f372b5b38dba3efac2727da818977c9c1de873f64cfa9f3",
+      "neighbor": "d264dee737b435262b27357c6d396d6a5222e0f17407fa42e5ee2193eb9bbada",
+      "cosine": 0.8266474008560181,
+      "decision": "retain",
+      "reason": "Fix availability and installation image part numbers are distinct tasks."
+    },
+    {
+      "id": "e2d3cbbbddfe958a3ccac6633083461590614ea7a552acf34fc5c08e4e9243f7",
+      "neighbor": "a807f5dafe4c3e62536069560ed94508fc2d4ce62344e38ae8582271e58f857d",
+      "cosine": 0.9912086725234985,
+      "decision": "quarantine",
+      "reason": "Same component and bulletin family despite distinct identifiers."
+    },
+    {
+      "id": "0ff165d02b28a5ef92b4f8a110b47f19110c6be49fcb7520e946db7c8d56f7ea",
+      "neighbor": "e09818372cc575de770dab94e325c8af178ff109451c8274d8de650f51e215a0",
+      "cosine": 0.9255441427230835,
+      "decision": "retain",
+      "reason": "Same product, distinct bulletin and problem scope."
+    },
+    {
+      "id": "695f01c6d93ca71019d6f28eff257ed26f75297c307cc6772cabe2ac8a2183c7",
+      "neighbor": "0f03516035952d959d0baaf0b947bdaea3454f40d31377290b770012f72d5293",
+      "cosine": 0.9325811862945557,
+      "decision": "quarantine",
+      "reason": "Same bulletin identifier across different IBM products."
+    },
+    {
+      "id": "9fb28a2ce854880b55a493cd3754acc947efbd3efe0fb8d0c5a8a168acb72e55",
+      "neighbor": "3e9012ffc122adcee90b3d7685142f5737141b04099b00adc1fa5dab26a74b4c",
+      "cosine": 0.8739522695541382,
+      "decision": "quarantine",
+      "reason": "Same product and compatibility question, different target Java versions."
+    },
+    {
+      "id": "919ecaa7e63e01aa6815c313d971dabc76478668dd78bf0dc52180d96d561ed1",
+      "neighbor": "533180b3761c12159f2c3d7918e3f18fdf11cd3b0561ec45f27a58b69ec4f3db",
+      "cosine": 0.8219850063323975,
+      "decision": "quarantine",
+      "reason": "Same product migration and overlapping destination version."
+    },
+    {
+      "id": "18b89796eab05105256980a03a8fb036571428bf30d9f3c7d56a02ea1905356c",
+      "neighbor": "c4096565a8ca03a457a701a2c23711cb30219ad4edd1ea9d52ea7b925f2c028c",
+      "cosine": 0.8207032680511475,
+      "decision": "retain",
+      "reason": "Shared DB2 context with different error signatures and causes."
+    },
+    {
+      "id": "b45ef0f595a77db0d6b59cd7cbc9b6c8ca8f93e3b4e51c363580c3475c09f66d",
+      "neighbor": "1d8af1b3d746a13717d008194008f7cb4597edf394d53cc671eb57bf003d5253",
+      "cosine": 0.8279417157173157,
+      "decision": "retain",
+      "reason": "Shared symptom across different components and operating scenarios."
+    },
+    {
+      "id": "0e18a4996db61e15c35edff5b333de0d0f5f193134b08d3e6bb03a36c95eee53",
+      "neighbor": "3e73406b87e166a610e4affee132ed0e5fae8a44b0ee59170f5059069b431a3d",
+      "cosine": 0.8753523826599121,
+      "decision": "quarantine",
+      "reason": "Same installation question with an expanded description."
+    },
+    {
+      "id": "93e8afe1369020ed21d570bde5d61480e52c26248218ec2f2394b378c97b8ffe",
+      "neighbor": "daf53aa1392a6b79722819767af90bd6a982cfde6a4188dc3df32ea1d5ae9906",
+      "cosine": 0.8705668449401855,
+      "decision": "quarantine",
+      "reason": "Same product and exception family, with different diagnostic context."
+    }
+  ]
+}

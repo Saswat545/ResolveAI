@@ -240,7 +240,7 @@ function App() {
     <main>
       <aside>
         <strong className="brand">
-          <i>R</i> ResolveAI
+          <img src={"/resolveai.png"} width="37" height="37" alt="" /> ResolveAI
         </strong>
         <nav aria-label="Workspace">
           {tabs.map((t) => (
@@ -253,41 +253,70 @@ function App() {
             </button>
           ))}
         </nav>
+        <a className="repo-link" href="https://github.com/Saswat545/ResolveAI">
+          View source on GitHub
+        </a>
       </aside>
       <section className="sheet">
         <header>
-          <small>Technical support</small>
           <h1>{tab}</h1>
+          {tab === tabs[0] && (
+            <p>
+              Investigate technical issues against source documentation. Follow
+              the evidence behind each response.
+            </p>
+          )}
         </header>
         {error && <p role="alert">{error}</p>}
         {tab === tabs[0] && (
           <>
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                run();
-              }}
-            >
-              <label htmlFor="ticket">Support ticket</label>
-              <textarea
-                id="ticket"
-                maxLength={2400}
-                value={q}
-                onChange={(e) => setQ(e.target.value)}
-                placeholder="Describe the error, product and version…"
-              />
-              <footer>
-                <button type="button" onClick={() => setQ(sample)}>
-                  Use example ticket
-                </button>
-                <button
-                  className="primary"
-                  disabled={busy || q.trim().length < 4}
-                >
-                  {busy ? "Investigating…" : "Investigate ticket"}
-                </button>
-              </footer>
-            </form>
+            <div className="ticket-grid">
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  run();
+                }}
+              >
+                <label htmlFor="ticket">Support ticket</label>
+                <textarea
+                  id="ticket"
+                  maxLength={2400}
+                  value={q}
+                  onChange={(e) => setQ(e.target.value)}
+                  placeholder="Describe the error, product and version…"
+                />
+                <footer>
+                  <button type="button" onClick={() => setQ(sample)}>
+                    Use example ticket
+                  </button>
+                  <button
+                    className="primary"
+                    disabled={busy || q.trim().length < 4}
+                  >
+                    {busy ? "Investigating…" : "Investigate ticket"}
+                  </button>
+                </footer>
+              </form>
+              <section className="workflow" aria-label="Investigation workflow">
+                <h2>What happens to your ticket</h2>
+                <ol>
+                  <li>
+                    <strong>Retrieve documentation</strong>
+                    <span>Find and rank relevant passages.</span>
+                  </li>
+                  <li>
+                    <strong>Assess the evidence</strong>
+                    <span>
+                      Try one query rewrite when evidence falls short.
+                    </span>
+                  </li>
+                  <li>
+                    <strong>Verify the response</strong>
+                    <span>Show a cited excerpt or ask for more detail.</span>
+                  </li>
+                </ol>
+              </section>
+            </div>
             {result && (
               <article aria-live="polite">
                 <small>{result.latency_ms.toLocaleString()} ms</small>

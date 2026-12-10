@@ -33,6 +33,19 @@ def instruction_like(text):
     )
 
 
+def claim_sentences(text):
+    """Separate prose claims while preserving versions, inline code and abbreviations."""
+    start = 0
+    for boundary in re.finditer(r"(?<=[.!?])\s+", text):
+        prefix = text[: boundary.start()]
+        if prefix.count("`") % 2 or re.search(r"\b(?:e\.g|i\.e|vs)\.$", prefix, re.I):
+            continue
+        yield text[start : boundary.start()].strip()
+        start = boundary.end()
+    if text[start:].strip():
+        yield text[start:].strip()
+
+
 def extract(question, passages):
     terms = set(tokens(question))
     candidates = []
@@ -127,20 +140,21 @@ class Pipeline:
                 or instruction_like(text)
             ):
                 return []
-            logits = self.verifier.predict([passages[key]], [text])[0]
-            probs = np.exp(logits - logits.max())
-            probs /= probs.sum()
-            label = self.verifier.model.config.id2label[int(probs.argmax())]
-            checked.append(
-                dict(
-                    text=text,
-                    citation=key,
-                    relation=label,
-                    confidence=float(probs.max()),
-                    supported=label == "entailment"
-                    and probs.max().item() >= self.threshold,
+            for text in claim_sentences(text):
+                logits = self.verifier.predict([passages[key]], [text])[0]
+                probs = np.exp(logits - logits.max())
+                probs /= probs.sum()
+                label = self.verifier.model.config.id2label[int(probs.argmax())]
+                checked.append(
+                    dict(
+                        text=text,
+                        citation=key,
+                        relation=label,
+                        confidence=float(probs.max()),
+                        supported=label == "entailment"
+                        and probs.max().item() >= self.threshold,
+                    )
                 )
-            )
         return checked
 
     def run(self, question):

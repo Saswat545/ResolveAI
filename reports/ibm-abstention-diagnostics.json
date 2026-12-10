@@ -1,0 +1,526 @@
+{
+  "protocol": "Historical IBM test for diagnostics only. Stage inferred from labels and traces. Relevance does not prove sufficiency, and overlap does not prove correctness.",
+  "historical_false_abstentions": {
+    "evidence gate despite relevant passage": 4,
+    "verification rejected candidate with reference overlap": 5,
+    "extractor selected a different passage": 2,
+    "relevant passage outside ranked candidates": 2,
+    "relevant passage below cutoff": 1
+  },
+  "segmentation_disagreements": 0,
+  "rows": [
+    {
+      "qid": "504131f4b3e963972857a00ce6f1b0195e1b77472b376f4335394dfefb0e887b",
+      "original_ids": [
+        "TRAIN_Q176"
+      ],
+      "historical_false_abstention": false,
+      "stage": "extractor selected a different passage",
+      "evidence": {
+        "incomplete": 0.08245186507701874,
+        "irrelevant": 0.020452076569199562,
+        "sufficient": 0.8970960378646851
+      },
+      "candidate_token_f1": 0.0,
+      "answerable": false,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "06c8a38eb2f2ade3d248ca302240eb63b2d028f9093208f67a72421741391857",
+      "original_ids": [
+        "TRAIN_Q334"
+      ],
+      "historical_false_abstention": true,
+      "stage": "evidence gate despite relevant passage",
+      "evidence": {
+        "incomplete": 0.7084492444992065,
+        "irrelevant": 0.06449548900127411,
+        "sufficient": 0.22705529630184174
+      },
+      "candidate_token_f1": 0.5512820512820513,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 0,
+      "unsplit_checks": 0
+    },
+    {
+      "qid": "5b5b8e55f912bcace3495a736f6fbea89a7c83aac78c2284e8747e0ae2f21dd5",
+      "original_ids": [
+        "TRAIN_Q383"
+      ],
+      "historical_false_abstention": true,
+      "stage": "evidence gate despite relevant passage",
+      "evidence": {
+        "incomplete": 0.6950932145118713,
+        "irrelevant": 0.17315414547920227,
+        "sufficient": 0.1317526251077652
+      },
+      "candidate_token_f1": 0.2127659574468085,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 0,
+      "unsplit_checks": 0
+    },
+    {
+      "qid": "bce69b5213d0ab97e030a262129bd334be8a7cd16d64e1c09963d6f41f31b361",
+      "original_ids": [
+        "TRAIN_Q318"
+      ],
+      "historical_false_abstention": true,
+      "stage": "verification rejected candidate with reference overlap",
+      "evidence": {
+        "incomplete": 0.11423835158348083,
+        "irrelevant": 0.05862424522638321,
+        "sufficient": 0.8271373510360718
+      },
+      "candidate_token_f1": 0.16363636363636364,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "7c1c8fb2a4f3957acb8370ae70c1eda84ba4cade34131d5bcd9c1097904b0662",
+      "original_ids": [
+        "TRAIN_Q380"
+      ],
+      "historical_false_abstention": true,
+      "stage": "verification rejected candidate with reference overlap",
+      "evidence": {
+        "incomplete": 0.2885693609714508,
+        "irrelevant": 0.05516126751899719,
+        "sufficient": 0.656269371509552
+      },
+      "candidate_token_f1": 0.5542168674698795,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "e005a73b87bc7ebc1ec4fb7fec9678a3a49fadcacbd286ccf2df6d2f00fdc384",
+      "original_ids": [
+        "TRAIN_Q571"
+      ],
+      "historical_false_abstention": false,
+      "stage": "no labeled relevant passage",
+      "evidence": {
+        "incomplete": 0.1111493855714798,
+        "irrelevant": 0.15859220921993256,
+        "sufficient": 0.7302584052085876
+      },
+      "candidate_token_f1": 0.0,
+      "answerable": false,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "d60cb2ab4cc4a73fcf2902d16dd527aa34ac72d0ba84b10caa1dd7edc8cc8213",
+      "original_ids": [
+        "TRAIN_Q130"
+      ],
+      "historical_false_abstention": false,
+      "stage": "extractor selected a different passage",
+      "evidence": {
+        "incomplete": 0.15454737842082977,
+        "irrelevant": 0.021638909354805946,
+        "sufficient": 0.8238137364387512
+      },
+      "candidate_token_f1": 0.07407407407407407,
+      "answerable": true,
+      "segmented_delivered": true,
+      "unsplit_delivered": true,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "8e75dbb729b85f2a0775353cab99cdfd660f13a0ab758d2889bf19cb40aa5cf4",
+      "original_ids": [
+        "TRAIN_Q332"
+      ],
+      "historical_false_abstention": true,
+      "stage": "evidence gate despite relevant passage",
+      "evidence": {
+        "incomplete": 0.3209839165210724,
+        "irrelevant": 0.5393146872520447,
+        "sufficient": 0.13970139622688293
+      },
+      "candidate_token_f1": 0.09929078014184398,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 0,
+      "unsplit_checks": 0
+    },
+    {
+      "qid": "97654abb95db335004d5a4b8abcabe3bba9096359f5941b66c9ee79f9e83cdce",
+      "original_ids": [
+        "TRAIN_Q119"
+      ],
+      "historical_false_abstention": false,
+      "stage": "relevant passage outside ranked candidates",
+      "evidence": {
+        "incomplete": 0.6505085825920105,
+        "irrelevant": 0.17154063284397125,
+        "sufficient": 0.17795081436634064
+      },
+      "candidate_token_f1": 0.0,
+      "answerable": false,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 0,
+      "unsplit_checks": 0
+    },
+    {
+      "qid": "63cf838f72d74ee6a3ac100f1612b88714c5e295a45861a89db64a2ae043ad73",
+      "original_ids": [
+        "TRAIN_Q449"
+      ],
+      "historical_false_abstention": false,
+      "stage": "answered",
+      "evidence": {
+        "incomplete": 0.3472127318382263,
+        "irrelevant": 0.03873493894934654,
+        "sufficient": 0.6140522956848145
+      },
+      "candidate_token_f1": 0.4090909090909091,
+      "answerable": true,
+      "segmented_delivered": true,
+      "unsplit_delivered": true,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "7b49ca1875673e2cc7d927c982436032bc385542d1e4528868a72b4c9696da17",
+      "original_ids": [
+        "TRAIN_Q228"
+      ],
+      "historical_false_abstention": true,
+      "stage": "evidence gate despite relevant passage",
+      "evidence": {
+        "incomplete": 0.6992172002792358,
+        "irrelevant": 0.13323603570461273,
+        "sufficient": 0.16754674911499023
+      },
+      "candidate_token_f1": 0.49230769230769234,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 0,
+      "unsplit_checks": 0
+    },
+    {
+      "qid": "1b4d84cea050433478089760fe7f4c678a5966e8fe60b1f34d987f3732d6aaf7",
+      "original_ids": [
+        "TRAIN_Q484"
+      ],
+      "historical_false_abstention": false,
+      "stage": "candidate has zero reference token overlap",
+      "evidence": {
+        "incomplete": 0.1988527774810791,
+        "irrelevant": 0.06233203411102295,
+        "sufficient": 0.738815188407898
+      },
+      "candidate_token_f1": 0.0,
+      "answerable": false,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "5791aacfdf851fd3faa351c541fd7e5ad1aded2c6f6a0404a811542e536a347d",
+      "original_ids": [
+        "TRAIN_Q310"
+      ],
+      "historical_false_abstention": false,
+      "stage": "extractor selected a different passage",
+      "evidence": {
+        "incomplete": 0.1215909942984581,
+        "irrelevant": 0.1216699555516243,
+        "sufficient": 0.7567390203475952
+      },
+      "candidate_token_f1": 0.32967032967032966,
+      "answerable": true,
+      "segmented_delivered": true,
+      "unsplit_delivered": true,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "f057b8b3486cb905ef60bc640d445173cc432f2ba14e2f0a1436022331bb0676",
+      "original_ids": [
+        "TRAIN_Q052"
+      ],
+      "historical_false_abstention": false,
+      "stage": "extractor selected a different passage",
+      "evidence": {
+        "incomplete": 0.034319814294576645,
+        "irrelevant": 0.0009188518743030727,
+        "sufficient": 0.9647612571716309
+      },
+      "candidate_token_f1": 0.22033898305084745,
+      "answerable": true,
+      "segmented_delivered": true,
+      "unsplit_delivered": true,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "c2a439fb70182a6aae837617ed9c7070f41fb1b27d7b781de5981eccd7eae0a9",
+      "original_ids": [
+        "TRAIN_Q504"
+      ],
+      "historical_false_abstention": true,
+      "stage": "verification rejected candidate with reference overlap",
+      "evidence": {
+        "incomplete": 0.38281241059303284,
+        "irrelevant": 0.041078366339206696,
+        "sufficient": 0.5761092305183411
+      },
+      "candidate_token_f1": 0.208955223880597,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "cdc178348186fdf4cb22b2d1d6f7534686eacb39651d0f56ef296fd3e0ffa45d",
+      "original_ids": [
+        "TRAIN_Q423"
+      ],
+      "historical_false_abstention": true,
+      "stage": "extractor selected a different passage",
+      "evidence": {
+        "incomplete": 0.2975339889526367,
+        "irrelevant": 0.1575431525707245,
+        "sufficient": 0.5449228882789612
+      },
+      "candidate_token_f1": 0.16666666666666666,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "47bb64644fde4c07b60a63264775d8eb1ded54b44b522e5082bae5c50422eb13",
+      "original_ids": [
+        "TRAIN_Q567"
+      ],
+      "historical_false_abstention": true,
+      "stage": "relevant passage outside ranked candidates",
+      "evidence": {
+        "incomplete": 0.2833023965358734,
+        "irrelevant": 0.3289034068584442,
+        "sufficient": 0.3877941966056824
+      },
+      "candidate_token_f1": 0.057971014492753624,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "3cf6408f28490c276a934ab4f3ea536c6e843d5c323c31b612db88c090523411",
+      "original_ids": [
+        "TRAIN_Q141"
+      ],
+      "historical_false_abstention": true,
+      "stage": "relevant passage outside ranked candidates",
+      "evidence": {
+        "incomplete": 0.11246700584888458,
+        "irrelevant": 0.06626836955547333,
+        "sufficient": 0.8212646245956421
+      },
+      "candidate_token_f1": 0.1935483870967742,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "2a5aceb0f0ea07570a476ed71d1b37e3e80a6aaa348f00ad1ebe972cfac26387",
+      "original_ids": [
+        "TRAIN_Q552"
+      ],
+      "historical_false_abstention": true,
+      "stage": "extractor selected a different passage",
+      "evidence": {
+        "incomplete": 0.4714389443397522,
+        "irrelevant": 0.009405815973877907,
+        "sufficient": 0.5191552639007568
+      },
+      "candidate_token_f1": 0.03669724770642202,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "aae4edbd27d89d21df1287ca7d6d8ade6959933b9685e7d6f6f5e8c87e3b9599",
+      "original_ids": [
+        "TRAIN_Q391"
+      ],
+      "historical_false_abstention": true,
+      "stage": "verification rejected candidate with reference overlap",
+      "evidence": {
+        "incomplete": 0.01873696967959404,
+        "irrelevant": 0.0009700850932858884,
+        "sufficient": 0.9802929759025574
+      },
+      "candidate_token_f1": 0.3170731707317073,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "355606a949e2b79257638c71de83beb60317020812319b75a7405d55738d3d32",
+      "original_ids": [
+        "TRAIN_Q317"
+      ],
+      "historical_false_abstention": false,
+      "stage": "extractor selected a different passage",
+      "evidence": {
+        "incomplete": 0.26050740480422974,
+        "irrelevant": 0.03753199800848961,
+        "sufficient": 0.7019606232643127
+      },
+      "candidate_token_f1": 0.0,
+      "answerable": false,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "6dcd27ac206c0a432cdb0dc1287dae2e4eb8baada0d9c281f702a0074e2061bd",
+      "original_ids": [
+        "TRAIN_Q075"
+      ],
+      "historical_false_abstention": true,
+      "stage": "relevant passage below cutoff",
+      "evidence": {
+        "incomplete": 0.08989681303501129,
+        "irrelevant": 0.06691060960292816,
+        "sufficient": 0.8431925177574158
+      },
+      "candidate_token_f1": 0.26666666666666666,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "59823bdf6c6139724842552d93f07d3e7ea901fd27fd010d38da1bb1b50852cf",
+      "original_ids": [
+        "TRAIN_Q250"
+      ],
+      "historical_false_abstention": true,
+      "stage": "verification rejected candidate with reference overlap",
+      "evidence": {
+        "incomplete": 0.034065116196870804,
+        "irrelevant": 0.005692481994628906,
+        "sufficient": 0.9602423310279846
+      },
+      "candidate_token_f1": 0.08,
+      "answerable": true,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "7295458b5a9585d736a6ef452d3d0743b25443a9f5891f0c72d9ff838a9ed5dd",
+      "original_ids": [
+        "TRAIN_Q142"
+      ],
+      "historical_false_abstention": false,
+      "stage": "evidence gate despite relevant passage",
+      "evidence": {
+        "incomplete": 0.7050309777259827,
+        "irrelevant": 0.1111668273806572,
+        "sufficient": 0.18380220234394073
+      },
+      "candidate_token_f1": 0.0,
+      "answerable": false,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 0,
+      "unsplit_checks": 0
+    },
+    {
+      "qid": "388ef0629832449fab524cc877268fd11f9a5008e8c2490b4be6ac2c2574be67",
+      "original_ids": [
+        "TRAIN_Q153"
+      ],
+      "historical_false_abstention": false,
+      "stage": "candidate has zero reference token overlap",
+      "evidence": {
+        "incomplete": 0.1320227086544037,
+        "irrelevant": 0.025563137605786324,
+        "sufficient": 0.8424140810966492
+      },
+      "candidate_token_f1": 0.0,
+      "answerable": false,
+      "segmented_delivered": true,
+      "unsplit_delivered": true,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    },
+    {
+      "qid": "0f13d240215a4ee0df81262098b0ca9996fb4aa0ceeb369a3c299d4adadddb84",
+      "original_ids": [
+        "TRAIN_Q558"
+      ],
+      "historical_false_abstention": false,
+      "stage": "evidence gate despite relevant passage",
+      "evidence": {
+        "incomplete": 0.09198224544525146,
+        "irrelevant": 0.8886521458625793,
+        "sufficient": 0.019365588203072548
+      },
+      "candidate_token_f1": 0.0,
+      "answerable": false,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 0,
+      "unsplit_checks": 0
+    },
+    {
+      "qid": "fb5e6b4622fc817d6a3cfb1ae59bfe6638ed7fc6da17f3d28004be4774b3be6e",
+      "original_ids": [
+        "TRAIN_Q542"
+      ],
+      "historical_false_abstention": false,
+      "stage": "extractor selected a different passage",
+      "evidence": {
+        "incomplete": 0.14113996922969818,
+        "irrelevant": 0.05772894620895386,
+        "sufficient": 0.8011311292648315
+      },
+      "candidate_token_f1": 0.0,
+      "answerable": false,
+      "segmented_delivered": false,
+      "unsplit_delivered": false,
+      "segmented_checks": 1,
+      "unsplit_checks": 1
+    }
+  ]
+}

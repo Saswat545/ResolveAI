@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ResolveAI | Technical support with traceable evidence</title>
+    <meta
+      name="description"
+      content="A research workbench for retrieving documentation, verifying technical support claims, and inspecting the routing decision."
+    />
+    <meta name="theme-color" content="#f5f5ef" />
+    <link rel="canonical" href="https://saswat545.github.io/ResolveAI/" />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="ResolveAI | Technical support with traceable evidence"
+    />
+    <meta
+      property="og:description"
+      content="Explore the workbench, its verification pipeline, and measured TechQA results."
+    />
+    <meta property="og:url" content="https://saswat545.github.io/ResolveAI/" />
+    <meta
+      property="og:image"
+      content="https://saswat545.github.io/ResolveAI/assets/social-preview.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="ResolveAI. Technical support with evidence you can inspect."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="portfolio.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="./"
+        ><img src="assets/logo.png" width="36" height="36" alt="" />ResolveAI</a
+      >
+      <nav aria-label="Project">
+        <a href="#results">Results</a
+        ><a href="https://github.com/Saswat545/ResolveAI">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <h1>See the evidence behind support answers.</h1>
+          <p>
+            ResolveAI retrieves technical documentation, checks claims, and
+            shows each decision.
+          </p>
+          <a class="action" href="#demo">Watch the demo</a>
+        </div>
+        <img
+          class="shot"
+          src="assets/workspace.png"
+          width="1440"
+          height="900"
+          alt="ResolveAI support workspace with a ticket form and evidence workflow"
+        />
+      </section>
+      <section class="section" id="demo">
+        <h2>From ticket to evidence</h2>
+        <p>
+          Watch the local workbench investigate a technical-support ticket and
+          inspect its evidence.
+        </p>
+        <video
+          controls
+          playsinline
+          preload="none"
+          poster="assets/workspace.png"
+          aria-label="ResolveAI workbench demo"
+          src="assets/resolveai-demo.mp4"
+        ></video>
+      </section>
+      <section class="section" id="architecture">
+        <h2>How the pipeline works</h2>
+        <p>
+          ResolveAI ranks passages, assesses whether they support an answer, and
+          verifies candidate claims before citing evidence or abstaining.
+        </p>
+        <img
+          class="shot"
+          src="assets/architecture.png"
+          width="1200"
+          height="380"
+          alt="BM25 and BGE retrieval, MiniLM reranking, XGBoost evidence assessment, response selection and DeBERTa NLI"
+        />
+      </section>
+      <section class="section" id="results">
+        <h2>Measured results</h2>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Measure</th>
+                <th scope="col">Result</th>
+                <th scope="col">Evaluation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Reranked Recall@5</td>
+                <td>71.7%</td>
+                <td>26 relevance-labeled test tickets</td>
+              </tr>
+              <tr>
+                <td>Evidence classifier macro F1</td>
+                <td>0.783</td>
+                <td>66 constructed validation bundles</td>
+              </tr>
+              <tr>
+                <td>Answerable tickets with an excerpt</td>
+                <td>4 / 18</td>
+                <td>IBM internal test</td>
+              </tr>
+              <tr>
+                <td>Correct abstentions</td>
+                <td>8 / 9</td>
+                <td>IBM-tagged unanswerable tickets</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Live support inference runs in the local workbench. The public page
+          presents the research and the recorded workflow.
+        </p>
+        <a
+          href="https://github.com/Saswat545/ResolveAI/blob/main/reports/research.md"
+          >Read the research report ↗</a
+        >
+      </section>
+    </main>
+    <footer>
+      <span>ResolveAI</span
+      ><a href="https://github.com/Saswat545/ResolveAI#run-locally"
+        >Run the workbench locally ↗</a
+      >
+    </footer>
+  </body>
+</html>

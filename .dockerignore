@@ -27,3 +27,6 @@
 
 !configs/
 !configs/*.json
+
+!frontend/public/
+!frontend/public/*.png

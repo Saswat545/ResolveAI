@@ -1,0 +1,590 @@
+{
+  "encoder_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "source_revision": "97808f3e5fd16ede40bbff6c2949af8139b2eb7b",
+  "threshold": 0.82,
+  "flagged": 11,
+  "screened": 83,
+  "rows": [
+    {
+      "id": "ba612ca45ea5ad07f88fc2217474bed60d6fb396d56355355bf57aa7ef2c833c",
+      "neighbor": "4f366e85eb0507b52dad2c84e27142c36f03acd3364979ae2aa5dbcec6e011d9",
+      "cosine": 0.7164105176925659,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "96f4705871e250d702e0829482f9d04252bd9c78257c2cd10948d7ccf0d5baac",
+      "neighbor": "653a1aabc4ee752d3c9378c5eacd26fb7b240bb768e92d88af643ff595672bfa",
+      "cosine": 0.7774152159690857,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "a33e02c46832a1b8a986430cb1bc78092d00fc5fb48dbd0b596380229e343cc6",
+      "neighbor": "c4096565a8ca03a457a701a2c23711cb30219ad4edd1ea9d52ea7b925f2c028c",
+      "cosine": 0.6944839954376221,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "5371715d5e5ba209fddb19dec5cdbe690d772f2c595bdc9c9af0e1d5e2877080",
+      "neighbor": "4e9c336d8a9b60b4eb0e78647104e99cf91849e71089b407e0735d361f8e40aa",
+      "cosine": 0.6818379163742065,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "b7a19d23db6603ddb1fa3e210069d4fec4938481d5145364c725761497c32e2e",
+      "neighbor": "713bf54ae680305d3b821c13b4c3932e3f33dfc97dbc77c49692262e62bc7e5f",
+      "cosine": 0.7239655256271362,
+      "lexical_jaccard": 0.003484320557491289,
+      "needs_review": false
+    },
+    {
+      "id": "3eac8446496cf513acbace9e9ccfec3129abf7ac1dd2a873f25c1eb583d48536",
+      "neighbor": "907ac2150b556be9fa6a5638f8789076353618b99a2cc5e7035acaed9ca395ba",
+      "cosine": 0.7536687254905701,
+      "lexical_jaccard": 0.012987012987012988,
+      "needs_review": false
+    },
+    {
+      "id": "e7deafdb215cf93e197ba7b2f0428d00a0504f44d131baee4c4b5254ed64a983",
+      "neighbor": "6d68412432718ea8bae61e1a1846d7f1a95eb4ce6cf2535522899f237989d6e7",
+      "cosine": 0.6216248273849487,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "84c4e026dae9d52dea9fafb0add724e13682d8dd4cbc700253d7b90c92ae8168",
+      "neighbor": "fda870c151de42804d791d1bb59b3ddbd66ac39d492401482e3cef52cc2ce8f3",
+      "cosine": 0.7170575857162476,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "b18a48f42a30cc4089979189628895879eeb4adc5e65f60e69bf268d6ed61829",
+      "neighbor": "d5501c5b120ef9156203fac1b78411b43e1945a69ab688ac150e50f217cf9453",
+      "cosine": 0.7489588260650635,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "49eacda50aa4c34c49527c28b0af9661b242f843e49360b36be2c11233b64ec6",
+      "neighbor": "2b844998c64adf343ceefbdae45cc9923b55258eb757a39b62270c859ec426b3",
+      "cosine": 0.7471756935119629,
+      "lexical_jaccard": 0.004166666666666667,
+      "needs_review": false
+    },
+    {
+      "id": "561228318747bcf88ea415196046037e231e7697f76e4e0e27f57f3b43b9fe6f",
+      "neighbor": "2319a10f344eac99f25b66e27c4946581f2a41d0b060d641b454b4178904a4b1",
+      "cosine": 0.829462468624115,
+      "lexical_jaccard": 0.07692307692307693,
+      "needs_review": true
+    },
+    {
+      "id": "a7daec0188b1420b188ce441fef5bb1c8cba68d2ba75cddc32217992f131cd8a",
+      "neighbor": "e4a519dc865531076d5a402182f69ab2128dfe43ca19e8a016a5c98a3d3bbb75",
+      "cosine": 0.7536778450012207,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "e4cfdaa2cfe9b3af90e194bda6c3a89a1e4dfced7898857221505a07412228f7",
+      "neighbor": "07c7b56ddeafd57b5e6e06f08293e91554c2b1534c7773938ea8662e77fe26a8",
+      "cosine": 0.7487187385559082,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "4fec64ff69950985ce67c758bcd465d9771cff30fabc38fe4f86b8762354528c",
+      "neighbor": "41b18ec3f281ca429e429db2cc5ae5c859ef47c0173f4859fcea9ec39c75a852",
+      "cosine": 0.7012476325035095,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "88238cb50828dfaf751f93cf450ef46bc6254fcd99e395ad8f19c34e3a967476",
+      "neighbor": "2f666e767a34b435962cda5bcc6e9292276e5e86cd69d74070ab0f7fe232e9f1",
+      "cosine": 0.7807781100273132,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "c6e40a25c22c002c1093a08dbf6b8b3d9beeebef8f4d1da7e9106b05ead945cd",
+      "neighbor": "e4a519dc865531076d5a402182f69ab2128dfe43ca19e8a016a5c98a3d3bbb75",
+      "cosine": 0.7118316888809204,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "f6cb446a781041dbc580ba8a0856dc33a6e92b7d398ed09521b6d59f261d6a99",
+      "neighbor": "3123f669d19a78b6f193aab9939a59f8224820e707b6ae0d6f8b2dffe786dfe9",
+      "cosine": 0.6969161629676819,
+      "lexical_jaccard": 0.05194805194805195,
+      "needs_review": false
+    },
+    {
+      "id": "70099dd67c19d6c07f372b5b38dba3efac2727da818977c9c1de873f64cfa9f3",
+      "neighbor": "d264dee737b435262b27357c6d396d6a5222e0f17407fa42e5ee2193eb9bbada",
+      "cosine": 0.8266474008560181,
+      "lexical_jaccard": 0.05555555555555555,
+      "needs_review": true
+    },
+    {
+      "id": "e2d3cbbbddfe958a3ccac6633083461590614ea7a552acf34fc5c08e4e9243f7",
+      "neighbor": "a807f5dafe4c3e62536069560ed94508fc2d4ce62344e38ae8582271e58f857d",
+      "cosine": 0.9912086725234985,
+      "lexical_jaccard": 0.5277777777777778,
+      "needs_review": true
+    },
+    {
+      "id": "0ff165d02b28a5ef92b4f8a110b47f19110c6be49fcb7520e946db7c8d56f7ea",
+      "neighbor": "e09818372cc575de770dab94e325c8af178ff109451c8274d8de650f51e215a0",
+      "cosine": 0.9255441427230835,
+      "lexical_jaccard": 0.25,
+      "needs_review": true
+    },
+    {
+      "id": "695f01c6d93ca71019d6f28eff257ed26f75297c307cc6772cabe2ac8a2183c7",
+      "neighbor": "0f03516035952d959d0baaf0b947bdaea3454f40d31377290b770012f72d5293",
+      "cosine": 0.9325811862945557,
+      "lexical_jaccard": 0.375,
+      "needs_review": true
+    },
+    {
+      "id": "44a0226e883b412ef899a67675b409614a8da2d7feff750b99f472aa601a337d",
+      "neighbor": "4e1b36a35587ee5cff2771e12ebc991b3062892dfc3e61ccb17e3fddf49f1443",
+      "cosine": 0.7618803977966309,
+      "lexical_jaccard": 0.021505376344086023,
+      "needs_review": false
+    },
+    {
+      "id": "3a0d7fd9b4ebc8df5dfba8347b68781f366f846d125cdee83cc8b418537e934e",
+      "neighbor": "62f097db6b3af2c2db2a9b29545f24353549870ce076df8131c5293582cca519",
+      "cosine": 0.7995154857635498,
+      "lexical_jaccard": 0.15789473684210525,
+      "needs_review": false
+    },
+    {
+      "id": "e5d2be11a897a788d603e81dced9d3dd7cea6cd0bc279353d6a13e742d29f779",
+      "neighbor": "caf1e856717e459cfba3052018c9d2fb35b202315ee45d9a4eb7674289f304b6",
+      "cosine": 0.739585816860199,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "d516809cf0f79b9faca7f4a36202ce2101c70c1349f489f127e6d868f58e0a8c",
+      "neighbor": "6cf93f6e18ca1418fbfe3d474c1cd46ef2044eba4aae8c9e9fc0f2fb336494b9",
+      "cosine": 0.729529857635498,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "a24547e9f7b15419377eb003acf3d8aed7485041c6fb74257e64c3cdd73e1552",
+      "neighbor": "082d0851cd905a79c9c9d4aa10a967621f756b6c19d0a2d5fd9f164cdf5826f5",
+      "cosine": 0.7420856952667236,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "5704d0690ad15f6bb818bf762bab9223f2244eded82277836c9283318294cd8c",
+      "neighbor": "62f097db6b3af2c2db2a9b29545f24353549870ce076df8131c5293582cca519",
+      "cosine": 0.706769585609436,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "28f9deacf70f8fa84a335fb990cf7ee708a877cd94c633e933809cb9925e1177",
+      "neighbor": "1cb8153a5b0648a429a391b798fe15d9a5fa9919c1d760278e6497fef8e62e3c",
+      "cosine": 0.770693838596344,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "77b1b3a43d6403512087c79834481aabf0818e172770e7f3471cf1f83acef609",
+      "neighbor": "f5c3ea6d4e579cd16f5c0a6d728b5743326c3848b3ef32c0a11c6c00fabd5548",
+      "cosine": 0.7491267919540405,
+      "lexical_jaccard": 0.0033222591362126247,
+      "needs_review": false
+    },
+    {
+      "id": "c44937cece3e0ec18a45cbc93e75cedbd7c90504321c6485877eaa02868dd372",
+      "neighbor": "6ee0f9b42bcbcc2878daccddbfaa9ceadbf0da5d914b578f8e24067c3c8c9872",
+      "cosine": 0.6780484914779663,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "8672a89296631ae2d40edb8b53981f79b00fec15a8059ef819a221d2cc983aec",
+      "neighbor": "ab2e6f78a5cbf45a6342af00a4eefa1499d7ae1696202c6c00f0bcb0c0e3a8bc",
+      "cosine": 0.7209278345108032,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "e1aa8e30ed11f18b5f464d840607dcaadcea372efa40334dcf9e5d92c88682df",
+      "neighbor": "e4a677186c04f3330ae0ef6380e6bd15a6ae18c1b0e6bd115b893ab238a0c82a",
+      "cosine": 0.7125545740127563,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "1b951efc9b7da6d17210ca8548eca3d8ec7138a71ba121a98936c83a56f3162c",
+      "neighbor": "2f3b14f01698d9536344c980ad6cb80ccebd706cad8fd338e7cc60d9475565fb",
+      "cosine": 0.7397687435150146,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "7decff8fab083bbf198f784f54df3bf361e663c51619e527831083b15a2ba5ea",
+      "neighbor": "70099dd67c19d6c07f372b5b38dba3efac2727da818977c9c1de873f64cfa9f3",
+      "cosine": 0.7082211375236511,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "3e9012ffc122adcee90b3d7685142f5737141b04099b00adc1fa5dab26a74b4c",
+      "neighbor": "ed0b24701953d0e50487302c45775f5986f2991655e323321c43fa116125c288",
+      "cosine": 0.754572868347168,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "9fb28a2ce854880b55a493cd3754acc947efbd3efe0fb8d0c5a8a168acb72e55",
+      "neighbor": "3e9012ffc122adcee90b3d7685142f5737141b04099b00adc1fa5dab26a74b4c",
+      "cosine": 0.8739522695541382,
+      "lexical_jaccard": 0.03571428571428571,
+      "needs_review": true
+    },
+    {
+      "id": "411c2b42f612d6a3287419ac5169f5fd8e70f004ef4584843554097b6d56d54a",
+      "neighbor": "535966bffc4a64e1321a846e824e1105c9ccc2925f68b2462887374700583d53",
+      "cosine": 0.8094872832298279,
+      "lexical_jaccard": 0.25,
+      "needs_review": false
+    },
+    {
+      "id": "e9cc560baf991e9e15dd262cd49c8b045d3240572fe296ada713f4855b4cc605",
+      "neighbor": "e68a22694032ddc221c391fe4f822caf305973bcd016de77ab317ef0a1d1bfeb",
+      "cosine": 0.6983621120452881,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "73c8344f62a68090d640e07782c89d6a3753c7557736700ada022a68d5192312",
+      "neighbor": "95bac67795823ae2743338b86d79169be58b93923a4ddf1faab69293b4257676",
+      "cosine": 0.7725375294685364,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "919ecaa7e63e01aa6815c313d971dabc76478668dd78bf0dc52180d96d561ed1",
+      "neighbor": "533180b3761c12159f2c3d7918e3f18fdf11cd3b0561ec45f27a58b69ec4f3db",
+      "cosine": 0.8219850063323975,
+      "lexical_jaccard": 0.22727272727272727,
+      "needs_review": true
+    },
+    {
+      "id": "0a258e8e0d8996d16fbe189059dffb6d45e044f6567e7ceeff4639a81ea26a1e",
+      "neighbor": "3e9012ffc122adcee90b3d7685142f5737141b04099b00adc1fa5dab26a74b4c",
+      "cosine": 0.7765872478485107,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "77b7786b222f9c242d9bdcb7174f18414807b3aca35242e60a8e4016f579e4ca",
+      "neighbor": "850955c1b85a9a2f185997e85f24fda7f5e793e440bc3e41810fc909e8dfa8c8",
+      "cosine": 0.6829136610031128,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "6f14f4f8384f586586578aa6428bed1281f8d17ba3c4d4a9ec9f9c214bdb2816",
+      "neighbor": "68fff856dffbbfdb00fe0d5ba1c20643fbadac75912d49c5a4931c846c2126b4",
+      "cosine": 0.8042311668395996,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "ec952d4ddd4f170a3d1187f4069d4848eaba0e14831477263b4f227e37238f25",
+      "neighbor": "e4f32449b29f4e0da2947729333412734af58121ae8c2a8f898871e156fb7e34",
+      "cosine": 0.763925313949585,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "97139af2b6245560c22e19892f0b45c226cec2e709288a4f0ec8a823fabdcfb7",
+      "neighbor": "4331813658cae13b5471d12566c6dbeb28833ae69b61cf0b72c148c9eb814f72",
+      "cosine": 0.713786780834198,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "68a5ac196b41ad547287e94ad733800615833496605d47bfb387784f8db130f1",
+      "neighbor": "f9713a0535e35e9fb38a762166a7df2a68600cdf7a9ce0c951e5b7333adf404a",
+      "cosine": 0.6723968982696533,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "82703bfde95a3f0a10679e4cc2e528c68ace02ce2daf014cf59291bb1a302bb4",
+      "neighbor": "703c9f93d99bda5a2d3dc4e5cd8e7585beb0583d3ab311ed400d395d16585fc8",
+      "cosine": 0.7478667497634888,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "00d43474b9605b3b805c3966ab5fe1fead4f65f0e96290442167e61f424dd75c",
+      "neighbor": "87b0662b4a0b55cd9e6cba18cb807af2de14196e62f86baf3fa6672f8a1701b4",
+      "cosine": 0.6592768430709839,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "a3dc6c89360891e5610866d5005c2d074f7beb285206c83c0e8fe09bdb7ce0d4",
+      "neighbor": "77c2c612d703d54531d963e82c901a8b07c010efac354756d0552da2016d5424",
+      "cosine": 0.6737728118896484,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "2a2888132071b5bc5564401645f0806d12a94e1d0a2452a72faf58af812218ca",
+      "neighbor": "2c432f0e952da0e440a1668a77edb209e12ca91ce2e3b1008209ee16d500d42a",
+      "cosine": 0.7068198323249817,
+      "lexical_jaccard": 0.006711409395973154,
+      "needs_review": false
+    },
+    {
+      "id": "a99ff738562f9b5794b50e9eb60184015626bed2d727483c49419f85b6713d5d",
+      "neighbor": "2f0948f5998a0bf95fc124bc28bb4472b9bffb4bcef7308c12e8f2da0172a7ad",
+      "cosine": 0.7098565101623535,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "1bfb31bb34e26cb4645905d0e812d3d36d8404142edf5a13867c6b547665e61e",
+      "neighbor": "30db7b2a7ee0b3cc905838c9089433d1a498989f89e12b821e3ea92fa1cff755",
+      "cosine": 0.7066289782524109,
+      "lexical_jaccard": 0.022727272727272728,
+      "needs_review": false
+    },
+    {
+      "id": "71b0226f8d8e6ac623157a9f48e962adb8d0fe7927d3f9f89e6ce86e3c2a118e",
+      "neighbor": "141d122e82b82101f68c17adc2e2f8d83a387a1b98b0ad24fcff082916772669",
+      "cosine": 0.7300727367401123,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "a8faa5515919c987537360e8344859ffc6bdcf89602bfcf287f80eef45b68ba6",
+      "neighbor": "c0e76b3eb8c8d5b5bf6cc2b996c9f30e69c0877ecae7194d060facd80bd900ae",
+      "cosine": 0.7093676328659058,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "d6b9fca995ae885a634da64982105dc201c533007fdf6d05d026c62e561f3fe4",
+      "neighbor": "3e9012ffc122adcee90b3d7685142f5737141b04099b00adc1fa5dab26a74b4c",
+      "cosine": 0.7437628507614136,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "2cedf68a53dfd3aae82833f3f2237895ba1a648015b73e1248d79cefeb9f0fe3",
+      "neighbor": "2f3b14f01698d9536344c980ad6cb80ccebd706cad8fd338e7cc60d9475565fb",
+      "cosine": 0.7378524541854858,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "5cbeadfb524932506c309a904b9282b2c55749f688a9553840b74e135170b235",
+      "neighbor": "8e8ccc76b3a8a7a5696e08715438251b671520203d33ce7c62cf42be6c372fcd",
+      "cosine": 0.7630555629730225,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "aa0648b2148301232e97d8c2980b27509e2ffab47ef6ecd00a69ed9aa781a3bf",
+      "neighbor": "c4096565a8ca03a457a701a2c23711cb30219ad4edd1ea9d52ea7b925f2c028c",
+      "cosine": 0.7479037046432495,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "56e25ab2836ee0faee995dfc99f1af68d0291f7f38dbb862db41587e359d05ca",
+      "neighbor": "907ac2150b556be9fa6a5638f8789076353618b99a2cc5e7035acaed9ca395ba",
+      "cosine": 0.7142484188079834,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "94e594620d64f9c57bcde270d74d340bf51304c05366da63f2b55465b22f2320",
+      "neighbor": "2c44fe226787de3b3a113e6ba7a0dbe5e45b9af4bc25910621433bf848605931",
+      "cosine": 0.7564280033111572,
+      "lexical_jaccard": 0.014492753623188406,
+      "needs_review": false
+    },
+    {
+      "id": "2b34dfe01def8eed61f4d06fa870b77abfe5cccff8673bae29f9bd13f753e90d",
+      "neighbor": "915ae5c82fc7c6e7760ad5e2d1a26091d304a6ad6d40889bc0f5e919d676015d",
+      "cosine": 0.7093913555145264,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "d976f8194ba0337d03af5df8ef6abfd46ace7a1e1b53ca006e23a2c9fc03d5bb",
+      "neighbor": "88e385fa6b5551db9d84afbb998295590f5b4abd759529885c7c15c31049b8c7",
+      "cosine": 0.6597837209701538,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "e51c952ead6baa529cbed5b0a3fbd21c5bfc0a2f29df676d4eb33637728e4627",
+      "neighbor": "9ca28214616a55c203a1ca82c706908dc7816ad4026a8700f0a88bd5705e3945",
+      "cosine": 0.7372993230819702,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "f34c0e45e6e9370ed1418e860a3726173bc3843b51ab9d944888602190d0bfcc",
+      "neighbor": "b686d79131f6b319d5988940420dd5388ca892382ccee5adf4eb18f970ba3e27",
+      "cosine": 0.8059242367744446,
+      "lexical_jaccard": 0.024752475247524754,
+      "needs_review": false
+    },
+    {
+      "id": "18b89796eab05105256980a03a8fb036571428bf30d9f3c7d56a02ea1905356c",
+      "neighbor": "c4096565a8ca03a457a701a2c23711cb30219ad4edd1ea9d52ea7b925f2c028c",
+      "cosine": 0.8207032680511475,
+      "lexical_jaccard": 0.0,
+      "needs_review": true
+    },
+    {
+      "id": "ec723c0b1bb230cff462700e8f7122250e42c0d09c510acb4a35734ff7047659",
+      "neighbor": "4146f8f6624f9cb2850334dd468fb05e1e58bb77b6f4be9078dd0a9f735c81f4",
+      "cosine": 0.7027802467346191,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "8ecde2a4945408a8a44cb962325b8514f09e666b022def731589a1350e875157",
+      "neighbor": "650f005de8f74c7207202f80fc87fbf834da46f1bba28ce0fdff4e36bc72883c",
+      "cosine": 0.7904068827629089,
+      "lexical_jaccard": 0.035211267605633804,
+      "needs_review": false
+    },
+    {
+      "id": "b45ef0f595a77db0d6b59cd7cbc9b6c8ca8f93e3b4e51c363580c3475c09f66d",
+      "neighbor": "1d8af1b3d746a13717d008194008f7cb4597edf394d53cc671eb57bf003d5253",
+      "cosine": 0.8279417157173157,
+      "lexical_jaccard": 0.029411764705882353,
+      "needs_review": true
+    },
+    {
+      "id": "3ae0466c74250cf64d79b36119cd4824d8dba292816173eba605ab40e4cdc7c5",
+      "neighbor": "b41c4b53196385c5e24850fb3a21abf6e513aa32ee786f438d0dcfa9b0480552",
+      "cosine": 0.6864784359931946,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "162d8c1978188b402826b0af3e1197143899b6dd8cc9634e84ec83093dd33f83",
+      "neighbor": "9c8921b11af26296578b8d6b8aea8eb09285a497b4548e5837c597c23ba01171",
+      "cosine": 0.7470061779022217,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "d1bbcaff162b667345017f2baa531702017ca80f48a4b9585c7e52d57e3bed03",
+      "neighbor": "f22992527a31ff7dd6d1d463df8822745e9ffd104c5e1860d3866daf63bd1d26",
+      "cosine": 0.8117654323577881,
+      "lexical_jaccard": 0.23333333333333334,
+      "needs_review": false
+    },
+    {
+      "id": "0e18a4996db61e15c35edff5b333de0d0f5f193134b08d3e6bb03a36c95eee53",
+      "neighbor": "3e73406b87e166a610e4affee132ed0e5fae8a44b0ee59170f5059069b431a3d",
+      "cosine": 0.8753523826599121,
+      "lexical_jaccard": 0.11666666666666667,
+      "needs_review": true
+    },
+    {
+      "id": "12ba613a05092400d00524a7d57c0f0da829b86f53074a65dd993c8a7b7f831d",
+      "neighbor": "a7daec0188b1420b188ce441fef5bb1c8cba68d2ba75cddc32217992f131cd8a",
+      "cosine": 0.7679684162139893,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "ccff8fc17b4c5c65714addb750b367bf6e076eed9b7a740aee5317eccc3e2fd4",
+      "neighbor": "a7937f029617758148f882c87ff46092188804710520d9dff5fb4850db10dd58",
+      "cosine": 0.7214500308036804,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "fe7b4cc77a4a2679572c106b747cd0a7d61501e0dfa7777ffee3548493a05087",
+      "neighbor": "141d122e82b82101f68c17adc2e2f8d83a387a1b98b0ad24fcff082916772669",
+      "cosine": 0.7365354299545288,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "0eb04f6400ad831b660268c6f32cb7ddc251372a052b08a2387a5d199f13a083",
+      "neighbor": "42650a2cbcaebb8a87e76e1e05c9683abf32d3e60f6168c2148354eec745fac1",
+      "cosine": 0.7993942499160767,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "2b441c379ca4070ecf39ff37fb7db66bfb81956b9156e9d314029faa82d23c70",
+      "neighbor": "ec952d4ddd4f170a3d1187f4069d4848eaba0e14831477263b4f227e37238f25",
+      "cosine": 0.6803970336914062,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "c6a1a3565f1d81aa416fa5ce8d507fd9c882c237f368078770724226464adf3e",
+      "neighbor": "1c7e8faa149d7480f953eab774da37787fbd81d8f7f754c2c55322bbe4b8286d",
+      "cosine": 0.7029308676719666,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "9fd2d005c4207c517854f5741a8d789fcaa8292885082ccc149a2c2ca7b6b507",
+      "neighbor": "354dd19f235eacdbdc3a42a62798f37a30b3a86fb5f9d701e5cd7728b476615d",
+      "cosine": 0.6875282526016235,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "6f3e57cb5403db8a01bcf9dd469ba2972b56beedb89ab283dc1bfdffa75d5d81",
+      "neighbor": "8c38aa2c8753e53b2303fd543eca5572d49f1734e1f807d8f196ab2b6955fcb9",
+      "cosine": 0.7491250038146973,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "93e8afe1369020ed21d570bde5d61480e52c26248218ec2f2394b378c97b8ffe",
+      "neighbor": "daf53aa1392a6b79722819767af90bd6a982cfde6a4188dc3df32ea1d5ae9906",
+      "cosine": 0.8705668449401855,
+      "lexical_jaccard": 0.05161290322580645,
+      "needs_review": true
+    },
+    {
+      "id": "10a0821bdf9be6c843841d07c495cceebba43e1202c86459c263cd9d7c2badaf",
+      "neighbor": "3f10b04760395ba559e5a1e0d2a92e302302b806c173f43d3bc65d7192a9cf7e",
+      "cosine": 0.7812856435775757,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    },
+    {
+      "id": "118ba5c7f4660851137e995800add39020dc0a600d83a5846ccdc73c2d7238d6",
+      "neighbor": "ba01569943335cec1f209d2419b7c61a4d1c5da35653a3871b7e50b91828e35f",
+      "cosine": 0.7097541689872742,
+      "lexical_jaccard": 0.0,
+      "needs_review": false
+    }
+  ]
+}

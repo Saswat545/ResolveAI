@@ -10,16 +10,19 @@ ROOT = Path(__file__).resolve().parents[1]
 MODELS = {
     "encoder": "BAAI/bge-small-en-v1.5",
     "reranker": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "verifier_minilm": "cross-encoder/nli-MiniLM2-L6-H768",
     "verifier": "cross-encoder/nli-deberta-v3-small",
 }
 
 
-def fetch():
-    manifest = {}
-    for role, repo in MODELS.items():
+def fetch(roles=None):
+    lock = ROOT / "artifacts/models.json"
+    manifest = json.loads(lock.read_text()) if lock.exists() else {}
+    roles = roles or ("encoder", "reranker", "verifier")
+    for role in roles:
+        repo = MODELS[role]
         base = "https://huggingface.co/"
-        lock = ROOT / "artifacts/models.json"
-        pinned = json.loads(lock.read_text()).get(role, {}) if lock.exists() else {}
+        pinned = manifest.get(role, {})
         suffix = "/revision/" + pinned["revision"] if pinned else ""
         response = requests.get(base + "api/models/" + repo + suffix, timeout=30)
         response.raise_for_status()
@@ -32,6 +35,8 @@ def fetch():
                 "tokenizer.json",
                 "special_tokens_map.json",
                 "vocab.txt",
+                "vocab.json",
+                "merges.txt",
                 "spm.model",
             }
         )

@@ -1,0 +1,1414 @@
+{
+  "split": "TechQA internal validation",
+  "systems": {
+    "single": {
+      "answerable": 19,
+      "unanswerable": 8,
+      "answerable_delivered": 6,
+      "unanswerable_abstained": 6,
+      "relevant_citations": 3,
+      "answerable_mean_token_f1": 0.06522218925669926,
+      "multi_claim_deliveries": 0
+    },
+    "bounded_multi": {
+      "answerable": 19,
+      "unanswerable": 8,
+      "answerable_delivered": 7,
+      "unanswerable_abstained": 5,
+      "relevant_citations": 3,
+      "answerable_mean_token_f1": 0.058132224481546924,
+      "multi_claim_deliveries": 1
+    }
+  },
+  "rows": [
+    {
+      "qid": "47ab79c71c7645b9554295afa0bf116082bbee8abc69eb793c2158425121c3d9",
+      "answerable": false,
+      "selection_ms": 338.11099999911676,
+      "baseline_ms": 8601,
+      "trace": [
+        {
+          "citations": [
+            "eb5cb0003a03737bf867594800584d383d2111d494810c4ce4d28eae7eaf4bb3:480"
+          ],
+          "relevance": -9.62443733215332,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "81a05ef9a857494f08e7bc0d422994606a4d421299fc7ef46a94b461cbc6c091:240"
+          ],
+          "relevance": 0.4966173768043518,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "faae3ee3c4a230b1153f21989f1665e6a8a87de5f4acee336603583547b85085",
+      "answerable": true,
+      "selection_ms": 409.65090000099735,
+      "baseline_ms": 3314,
+      "trace": [
+        {
+          "citations": [
+            "cd9003c96ee180cdd106d579a85e74388d35de478a29489bdfce12f19a143c87:0"
+          ],
+          "relevance": -2.287287712097168,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "eb5cb0003a03737bf867594800584d383d2111d494810c4ce4d28eae7eaf4bb3:240"
+          ],
+          "relevance": -6.202921390533447,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "eb5cb0003a03737bf867594800584d383d2111d494810c4ce4d28eae7eaf4bb3:0"
+          ],
+          "relevance": -5.991259574890137,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": true,
+        "token_f1": 0.5543478260869565
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "badde0da798731257edd666ad9e8c0288a6de3b5d20adb474ad8a412699c988b",
+      "answerable": true,
+      "selection_ms": 1255.565800000113,
+      "baseline_ms": 3423,
+      "trace": [
+        {
+          "citations": [
+            "b2296ec6e1fb57308860952e0481b5774d1182bf44637fb816624c72328ae7e3:0"
+          ],
+          "relevance": 3.342442750930786,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "6044f939a9f3f1b47fdcd3ab4bce9ce4d00c4c42b5e7a8cddb37083bfcfe0800:240"
+          ],
+          "relevance": 4.422454833984375,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "974aa45340dafc6b4d0b98f3e4c3b23f459d46da824a548772ba364d1193480d:0"
+          ],
+          "relevance": -6.4948577880859375,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.11382113821138211
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.11382113821138211
+      }
+    },
+    {
+      "qid": "ef0b83754b6e408385c10434db6a459209e38d674bfeb991246a82726998f7d6",
+      "answerable": true,
+      "selection_ms": 774.7201999991375,
+      "baseline_ms": 3376,
+      "trace": [
+        {
+          "citations": [
+            "3cd269788c617aa2b4574b5756f407eecc38604af12cfe3bf0a279cfc20a5ed9:0"
+          ],
+          "relevance": -2.9791054725646973,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "8e90197008b94873c3251b7c011b32c0a96db58baf2751a6c0c909620a85748a:0"
+          ],
+          "relevance": 3.6995105743408203,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "ffdad32c4fc1402f5023daa5c06b6ff442079c619aaef295640e972f1116e790:0"
+          ],
+          "relevance": -0.13721244037151337,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.1
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.1
+      }
+    },
+    {
+      "qid": "6d229215c3fcac553830018ee2ce1924a34ee49ea4a62ae0dbdc82870a36b13f",
+      "answerable": false,
+      "selection_ms": 2183.135900000707,
+      "baseline_ms": 3467,
+      "trace": [
+        {
+          "citations": [
+            "15084a0602e758e7ec7aafacd4c4016d72512b42161dd15ee646ff1f44d5228a:0"
+          ],
+          "relevance": 2.3982584476470947,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "1eccc2e160b139ed3322c68f06e2a688c53113fda71a9f7319e04fa8d01a44fb:0"
+          ],
+          "relevance": 1.303288459777832,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "4db51a6f2f45c34d8877e41d1492e321b5693514f22d3df2226084636654a6fd:0"
+          ],
+          "relevance": 3.9722633361816406,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "8ab5622d63179b0f5917f646ffdaf7891f9a58770d738ee906855eab668a8edd",
+      "answerable": true,
+      "selection_ms": 1329.055000000153,
+      "baseline_ms": 3199,
+      "trace": [
+        {
+          "citations": [
+            "7ea8a6acece849dbfce98afe5d7350f6d98c0f97116f54b0ada0ace73011a98c:0"
+          ],
+          "relevance": 0.22900240123271942,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "c7f74366875baa8698495d6d2d784df952d7482741e64028bcf195b2e7837f72:0"
+          ],
+          "relevance": 1.7121566534042358,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "e27e5e3076631bba8677dbab0ce7faa6468ee3fafa0316fdecbf2ae996a3855e:0"
+          ],
+          "relevance": -3.39387845993042,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": true,
+        "token_f1": 0.20224719101123595
+      }
+    },
+    {
+      "qid": "79c9e5c739f7fd8bd10b3fa35141b1c4a2a552bcdb7072a1c9bb1be877070103",
+      "answerable": false,
+      "selection_ms": 132.0928000004642,
+      "baseline_ms": 2798,
+      "trace": [
+        {
+          "citations": [
+            "b55f94d214a120b382f5707242194c55b1bc12be85948a92ee24ba18280d5e70:0"
+          ],
+          "relevance": -7.21195125579834,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "f2c99a097f83046e70d3a82f0b8ca6e1fea7e02fc5338e458b00c31608c55f20:0"
+          ],
+          "relevance": -7.21195125579834,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "42b4f4f0787fbd19c91832887d83b0d651eed755b83c24ae1872732dd9b5a2e9:0"
+          ],
+          "relevance": -7.21195125579834,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "58395ff363a0d3c55eb4490df963492f99e5e6b51ee58baabc973dbd2865e57f",
+      "answerable": true,
+      "selection_ms": 674.7785999996267,
+      "baseline_ms": 3086,
+      "trace": [
+        {
+          "citations": [
+            "98297ed0fab036c215b0ee5181ead6f9f792dd4e25f58230a2ccb77364933160:0"
+          ],
+          "relevance": 6.244245529174805,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "f7306490e980cb7bf1b135a80b4c0fce2d4da19f6dfb4e32c1d3af66b0dfebcd:0"
+          ],
+          "relevance": -4.861966133117676,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "fa9b18b4bb203c8ddc745a089299e7c327b8baf2c7bd646187667137ec395592:0"
+          ],
+          "relevance": -6.303508758544922,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "63875191ddf9baa1249d397c0f008bb0e179f7cd7cf18c9dd77a38b84d63a0a3",
+      "answerable": true,
+      "selection_ms": 713.029299999107,
+      "baseline_ms": 3136,
+      "trace": [
+        {
+          "citations": [
+            "5b941ec599e6aec1f6198a4dd5bbbb1e007400cadf7b6072c1ea4dd805694605:0"
+          ],
+          "relevance": -0.33743584156036377,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "999984173e8b73df42dfc7889ee212a2b3628fc7986c5043b9734e332d0b56d0:240"
+          ],
+          "relevance": -2.6899983882904053,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "999984173e8b73df42dfc7889ee212a2b3628fc7986c5043b9734e332d0b56d0:0"
+          ],
+          "relevance": 1.569676160812378,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "c1104cde3b1c64c18b996ad5ee6faa25f758b6b27d7af2a1cca2a6c90c3a07ac",
+      "answerable": true,
+      "selection_ms": 131.75709999995888,
+      "baseline_ms": 3050,
+      "trace": [
+        {
+          "citations": [
+            "8799d2a7af27f2ed1e7b538471e224e78ac971b947a973d54ca0ef7aa5177ad6:0"
+          ],
+          "relevance": -4.207614898681641,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "d61a0a96f25eae207f8c865de05c6202176ba86b9a7cdba141cf108181323839:0"
+          ],
+          "relevance": -0.20017683506011963,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "d61a0a96f25eae207f8c865de05c6202176ba86b9a7cdba141cf108181323839:240"
+          ],
+          "relevance": -0.22138750553131104,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "aac280179c8545d006c2b1c4ff221050e3764b4aa4c89d4f67ab5f46fd83e8d3",
+      "answerable": true,
+      "selection_ms": 2145.991800000047,
+      "baseline_ms": 3257,
+      "trace": [
+        {
+          "citations": [
+            "f1fcd7567014f55fe655b4b91ea9ef39ed3d3961f8f9d35c630cb37c11768901:0"
+          ],
+          "relevance": 7.115673065185547,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "69175a6256ff5bc2160b49570934b7f28882a8200d267d9a1e99acac788119cf:0"
+          ],
+          "relevance": 3.5026230812072754,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "3f73364e0b758f3c8baf362d4b0c74fd373b4ad9b324636e45280663deff1ac3:0"
+          ],
+          "relevance": 4.709465026855469,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": true,
+        "token_f1": 0.08771929824561403
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": true,
+        "token_f1": 0.08771929824561403
+      }
+    },
+    {
+      "qid": "3ec7a8c141483cb5d2536c87f3396719c1ff3bc382a73e06782ec92788f36cdf",
+      "answerable": false,
+      "selection_ms": 2164.6877999992284,
+      "baseline_ms": 3133,
+      "trace": [
+        {
+          "citations": [
+            "a922f663d15825f5ae0beed1a3b1f6ddf66cb5e8ef4aa57bc7c6fc78855655e8:0"
+          ],
+          "relevance": 3.7337422370910645,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "b73e5127a63abef4348c994f3c2374b693dda6c49ed7854e9053756126808418:0"
+          ],
+          "relevance": 3.510545253753662,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "77606aac083b378355a2b63a3849cd6681344e987db119728f57bdfe6d4cf9a4:0"
+          ],
+          "relevance": 3.790055274963379,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "5199ee0ca1304611b1385a0dccad3cb9c4c38e9f719361f9a00d7254d3afc062",
+      "answerable": false,
+      "selection_ms": 3462.602900001002,
+      "baseline_ms": 3687,
+      "trace": [
+        {
+          "citations": [
+            "b42dafa82aa82f332e40ac6245dfef65466bba6db9bb21b9c26fa39c84719268:0"
+          ],
+          "relevance": 4.587080955505371,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "194c7e793f0cfba7e18799800b7d346f19af33cba4a84a49f2d1e3dfe95ca3bb:0"
+          ],
+          "relevance": 2.124725818634033,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "69175a6256ff5bc2160b49570934b7f28882a8200d267d9a1e99acac788119cf:0"
+          ],
+          "relevance": 4.666351795196533,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "b42dafa82aa82f332e40ac6245dfef65466bba6db9bb21b9c26fa39c84719268:0",
+            "194c7e793f0cfba7e18799800b7d346f19af33cba4a84a49f2d1e3dfe95ca3bb:0"
+          ],
+          "version_consistent": true,
+          "compatible": true,
+          "relations": [
+            "neutral",
+            "neutral"
+          ],
+          "question_term_coverage": 0.2916666666666667
+        },
+        {
+          "citations": [
+            "194c7e793f0cfba7e18799800b7d346f19af33cba4a84a49f2d1e3dfe95ca3bb:0",
+            "69175a6256ff5bc2160b49570934b7f28882a8200d267d9a1e99acac788119cf:0"
+          ],
+          "version_consistent": true,
+          "compatible": true,
+          "relations": [
+            "neutral",
+            "neutral"
+          ],
+          "question_term_coverage": 0.2916666666666667
+        }
+      ],
+      "single": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "97440a2dd84ed840f44be79b2344f9d642a17600fc596062a5be62119b74b15b",
+      "answerable": true,
+      "selection_ms": 1690.9291000010853,
+      "baseline_ms": 3276,
+      "trace": [
+        {
+          "citations": [
+            "ce2c9b4dbcc168585fb5b1fa692f018d7bf71a9917d4aaa307b45a483c59ce7f:0"
+          ],
+          "relevance": 1.1010494232177734,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "6044f939a9f3f1b47fdcd3ab4bce9ce4d00c4c42b5e7a8cddb37083bfcfe0800:240"
+          ],
+          "relevance": 0.402390718460083,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "a68cf8887f43897365f8fd304bbce8428d03a71caebfeff00702177e2badd724:0"
+          ],
+          "relevance": -7.899062156677246,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.05
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.05
+      }
+    },
+    {
+      "qid": "1751099802a7f87d6d3fe26ff063131d880c7d73bb25f62846a52e41b878faf4",
+      "answerable": true,
+      "selection_ms": 701.9012999990082,
+      "baseline_ms": 3501,
+      "trace": [
+        {
+          "citations": [
+            "0fece1e447c1be9ec01e0d9a57af32e3d45bd0dd503fc012eabeb700260482e6:0"
+          ],
+          "relevance": 1.4716609716415405,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "307496857dc2b9e6573d771392a4cdf0d90659d74938c4c27515562114e7c406:0"
+          ],
+          "relevance": -3.2613139152526855,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "d573051be8819d1d73e78d43a8ac7c26f2205385ae80a3a93185ee64fafa930f:0"
+          ],
+          "relevance": -1.0965361595153809,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "fdbd8d249aade1afb3011bf2f5364fb408eeffd8a7b8caf0291135bec8d45bf3",
+      "answerable": false,
+      "selection_ms": 153.18529999967723,
+      "baseline_ms": 3056,
+      "trace": [
+        {
+          "citations": [
+            "b55f94d214a120b382f5707242194c55b1bc12be85948a92ee24ba18280d5e70:0"
+          ],
+          "relevance": -6.960853576660156,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "f2c99a097f83046e70d3a82f0b8ca6e1fea7e02fc5338e458b00c31608c55f20:0"
+          ],
+          "relevance": -6.960853576660156,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "42b4f4f0787fbd19c91832887d83b0d651eed755b83c24ae1872732dd9b5a2e9:0"
+          ],
+          "relevance": -6.960853576660156,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "26900d9f3a9e86f5a7e67e275fe8914df7d753c3e4f778877b69202578603a7b",
+      "answerable": false,
+      "selection_ms": 3826.0849000016606,
+      "baseline_ms": 3284,
+      "trace": [
+        {
+          "citations": [
+            "150ad068efa757fd960747ab76ff15fb6f8a75eca42c6872955ef993c2565950:0"
+          ],
+          "relevance": 2.724374294281006,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "fc6fc0d537b44f9016e59f7482ca250a52a14bc94d2f6c058d1ad00e8b2efae3:0"
+          ],
+          "relevance": 2.852593421936035,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "0ad5a60808627486d03bfa9228daaecd1d009cfcb288b4627223f010561503a8:240"
+          ],
+          "relevance": 2.022408962249756,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "150ad068efa757fd960747ab76ff15fb6f8a75eca42c6872955ef993c2565950:0",
+            "fc6fc0d537b44f9016e59f7482ca250a52a14bc94d2f6c058d1ad00e8b2efae3:0"
+          ],
+          "version_consistent": true,
+          "compatible": true,
+          "relations": [
+            "entailment",
+            "entailment"
+          ],
+          "question_term_coverage": 0.47619047619047616
+        },
+        {
+          "citations": [
+            "150ad068efa757fd960747ab76ff15fb6f8a75eca42c6872955ef993c2565950:0",
+            "0ad5a60808627486d03bfa9228daaecd1d009cfcb288b4627223f010561503a8:240"
+          ],
+          "version_consistent": true,
+          "compatible": false,
+          "relations": [
+            "contradiction",
+            "neutral"
+          ],
+          "question_term_coverage": 0.38095238095238093
+        },
+        {
+          "citations": [
+            "fc6fc0d537b44f9016e59f7482ca250a52a14bc94d2f6c058d1ad00e8b2efae3:0",
+            "0ad5a60808627486d03bfa9228daaecd1d009cfcb288b4627223f010561503a8:240"
+          ],
+          "version_consistent": true,
+          "compatible": false,
+          "relations": [
+            "contradiction",
+            "neutral"
+          ],
+          "question_term_coverage": 0.47619047619047616
+        }
+      ],
+      "single": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 2,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "35f3a4857a4b10db25779e8cdfea9295800ebe9e325546c628261fa586e2d150",
+      "answerable": false,
+      "selection_ms": 133.63159999971685,
+      "baseline_ms": 2821,
+      "trace": [
+        {
+          "citations": [
+            "42b4f4f0787fbd19c91832887d83b0d651eed755b83c24ae1872732dd9b5a2e9:0"
+          ],
+          "relevance": -7.277486324310303,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "f2c99a097f83046e70d3a82f0b8ca6e1fea7e02fc5338e458b00c31608c55f20:0"
+          ],
+          "relevance": -7.277486324310303,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "b55f94d214a120b382f5707242194c55b1bc12be85948a92ee24ba18280d5e70:0"
+          ],
+          "relevance": -7.277486324310303,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "0d5b7bd396dbc4b3f133ce5b04742a4eb3c48400de8ceebfb95c494dd142c2be",
+      "answerable": true,
+      "selection_ms": 2079.3673999996827,
+      "baseline_ms": 3224,
+      "trace": [
+        {
+          "citations": [
+            "fb82064fa69c99d1cfa55da24067230880616ff83be89ed60cd727e6bcfc4baf:0"
+          ],
+          "relevance": 5.211520671844482,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "fc33754772db5780d45e1edf74c85f72f757aaf27aa97c3298c0d3220a903bf8:0"
+          ],
+          "relevance": 4.018744468688965,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "5bf40ece280cb06cf70107734c0871eb25cd933d0f199556a2ee5c816ddfdf16:0"
+          ],
+          "relevance": 3.6321961879730225,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "c8475ce1a4779770ae5feff4092d172eba534e8ff9bc28f3f028303983eeb846",
+      "answerable": true,
+      "selection_ms": 1235.70429999927,
+      "baseline_ms": 3124,
+      "trace": [
+        {
+          "citations": [
+            "49a4083e325aa7c7408e339dbac4bc2cca098ee484274827dc90b41238e026ba:0"
+          ],
+          "relevance": 3.389859914779663,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "634357e767cbf5b24abdb69b56914e8d46e02fc31db53caee891191ad44be60c:0"
+          ],
+          "relevance": 4.702695846557617,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "24c0de2abecd9c96cffceab4c398ed0c06c34d6fa1a43032d24326aa29b468a8:0"
+          ],
+          "relevance": 4.834576606750488,
+          "version_consistent": false,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": true,
+        "token_f1": 0.3333333333333333
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": true,
+        "token_f1": 0.3333333333333333
+      }
+    },
+    {
+      "qid": "0a5e1fa1db4b5fe2c755171599e0017cca938d77fb17ae499b552d0c2c64da23",
+      "answerable": true,
+      "selection_ms": 2205.5417000010493,
+      "baseline_ms": 3068,
+      "trace": [
+        {
+          "citations": [
+            "a2db7c0b2525f4bc55a9be02f91c0eb2597fad3317ea1a2422036e894354e84b:0"
+          ],
+          "relevance": 6.159790992736816,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "b77ed5a778bb5828cc40a6fc2b74f25f43573856d62d8286fed807135c62e06c:0"
+          ],
+          "relevance": 4.116046905517578,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        },
+        {
+          "citations": [
+            "b42dafa82aa82f332e40ac6245dfef65466bba6db9bb21b9c26fa39c84719268:0"
+          ],
+          "relevance": 2.784000873565674,
+          "version_consistent": true,
+          "supported": true,
+          "relations": [
+            "entailment"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": true,
+        "claim_count": 1,
+        "relevant_citation": false,
+        "token_f1": 0.21739130434782608
+      }
+    },
+    {
+      "qid": "7d616ba9c88d54a346bd22ae1ffcc7fae3e3e2234a3552f0d29c802727344180",
+      "answerable": true,
+      "selection_ms": 2216.5945999986434,
+      "baseline_ms": 3195,
+      "trace": [
+        {
+          "citations": [
+            "a922f663d15825f5ae0beed1a3b1f6ddf66cb5e8ef4aa57bc7c6fc78855655e8:0"
+          ],
+          "relevance": 6.358013153076172,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "1d9450f59323a5960d15cf93e70bf1a11c39cc4f983277a2d9e927e19efbdc3b:0"
+          ],
+          "relevance": 6.2415876388549805,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "contradiction"
+          ]
+        },
+        {
+          "citations": [
+            "2407b3f857c88eae8a0d4a82f7aeb115657c3c0d40bdae1d65c230274fa9cc03:0"
+          ],
+          "relevance": 5.483591079711914,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "d53bb6f4b8dc727ea62aa1fccb3d122089b67b1be3b691ad3aa2591f99e6fbb7",
+      "answerable": true,
+      "selection_ms": 0.002599999788799323,
+      "baseline_ms": 4858,
+      "trace": [],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "37f997158aafa77c10a5f4f58e48c536ecdd2afb076d78815a3f5eefaf51cd2c",
+      "answerable": true,
+      "selection_ms": 623.1337000008352,
+      "baseline_ms": 3037,
+      "trace": [
+        {
+          "citations": [
+            "3967340922751b36831a382256214d2c96c4dbdee97526e6db6b8e2e89170809:0"
+          ],
+          "relevance": -2.133007049560547,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "d6aec4fcaa89fee3fdf9eab8672e4fb0fb1dfc713b0a2c4b991b0088406d7961:0"
+          ],
+          "relevance": 1.4563603401184082,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "fa9eea419d5ae86e85847d70c5fbc9ba7ed687878ac9dba5bd24bc463cf710ab:0"
+          ],
+          "relevance": -8.519083023071289,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "ded9e973a0df560e24c03d38de5e48023003df5054ca2f8b4713ceb377adb20a",
+      "answerable": true,
+      "selection_ms": 1986.3451999990502,
+      "baseline_ms": 3244,
+      "trace": [
+        {
+          "citations": [
+            "762e0ca2059675d7e2bff64917f34218ad3c297e8d941ad92108ac5d5e87cf53:0"
+          ],
+          "relevance": 5.598793029785156,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "a0f8afce3c1b52f261480adb9217ab7c734819cd2eef42b87f2159ef4862681f:0"
+          ],
+          "relevance": 2.6661694049835205,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "a1cfe5caec0f6a3e93574a1b610a5a9ed624d4fdadc092b345f9e691c2f5ec95:0"
+          ],
+          "relevance": 3.596965789794922,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "05c7b5d344ed21bca00fd89d9a14369bfb982453079d66898839dea371277ad2",
+      "answerable": true,
+      "selection_ms": 729.454700000133,
+      "baseline_ms": 2948,
+      "trace": [
+        {
+          "citations": [
+            "5bf50cd4e34d719d1e8ea5ee257f7579855cc8e987e3caebf40e00e818faf876:0"
+          ],
+          "relevance": -0.1234087347984314,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "5bf50cd4e34d719d1e8ea5ee257f7579855cc8e987e3caebf40e00e818faf876:480"
+          ],
+          "relevance": -1.4499412775039673,
+          "version_consistent": true,
+          "supported": false,
+          "relations": []
+        },
+        {
+          "citations": [
+            "5bf50cd4e34d719d1e8ea5ee257f7579855cc8e987e3caebf40e00e818faf876:240"
+          ],
+          "relevance": 1.7033429145812988,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    },
+    {
+      "qid": "4f8facdaab3e217f41a8e9e34820e7d02ad893798bc2ec028d46be7b0ce677e9",
+      "answerable": true,
+      "selection_ms": 2327.6057000002766,
+      "baseline_ms": 2686,
+      "trace": [
+        {
+          "citations": [
+            "06eecb39abe6667026924af8aabaab47cd6903c1263ec43ec78f0b81d6ad7a0e:240"
+          ],
+          "relevance": 4.60228967666626,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "78927f22dc3b9e826173c47f386232113002d6313040a685bb2e80decd40e2cb:240"
+          ],
+          "relevance": 3.024336338043213,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        },
+        {
+          "citations": [
+            "c492a1c2722dcd370bddd0c1785121b42825a5b02a4faf727deb13dbe8d4e5b8:0"
+          ],
+          "relevance": 2.5648202896118164,
+          "version_consistent": true,
+          "supported": false,
+          "relations": [
+            "neutral"
+          ]
+        }
+      ],
+      "single": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      },
+      "bounded_multi": {
+        "delivered": false,
+        "claim_count": 0,
+        "relevant_citation": false,
+        "token_f1": 0.0
+      }
+    }
+  ],
+  "added_selection_p95_ms": 3122.1037400007835,
+  "limitations": "Reference overlap and query-term coverage are proxies. Technical correctness and completeness require independent review. Selection time is measured after the existing controller run."
+}
